@@ -1,0 +1,1102 @@
+<!DOCTYPE html>
+<html lang="en" class="no-dl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>designsuite.ai brand guidelines</title>
+<meta name="claude:search" content="An interactive brand guidelines website for Designsuite.ai, a design-to-code shipping studio, covering introduction, logo, colour, typography, graphics, social media, AI guidelines and downloads. Visitors scroll through construction, motion, logo versions, a live playground, clearspace, minimum size, colourways, real-world use and misuse. It has a sticky sidebar, a minimal white hero with a large logo symbol and its construction lines, and copy and download buttons for every logo as SVG or PNG plus a full brand-kit ZIP, like an online brand book or brand portal.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Stack+Sans+Notch:wght@200..700&family=Inter:wght@400;500;600&family=Geist:wght@400;500;600&family=Geist+Mono:wght@400&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#EEECE9;--card:#F6F5F3;--panel:#FFFFFF;--ink:#000A33;--text:#000A33;--muted:#6B6E7E;--line:#E3E0DB;--red:#EF4444;--paper:#F0EDEB;--blush:#FDE3E1;--peach:#FFC59E;--logo-ink:#000A33;--seg:#F1EFEC;--dot:#E4E4E4;--t0:#EEF0F5;--t1:#E3E7F0;--tb:#FDE3E1;--tp:#FFE9D6;--tl:#E6ECFB}
+:root[data-theme=dark]{color-scheme:dark;--bg:#0B0C12;--card:#14151C;--panel:#1C1D25;--text:#F2F1EE;--muted:#9A9CAA;--line:#2A2B35;--logo-ink:#FFFFFF;--seg:#24252E;--dot:#2A2B35;--t0:#20222C;--t1:#262935;--tb:#3A2228;--tp:#3A2E25;--tl:#222A40}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:16px}
+body{margin:0;background:var(--bg);color:var(--text);font:15px/1.55 Inter,ui-sans-serif,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased;transition:background .3s}
+button{font:inherit;color:inherit;cursor:pointer;border:0;background:none}
+button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid var(--red);outline-offset:2px}
+.mono{font-family:"Geist Mono",ui-monospace,monospace;font-size:11.5px;color:var(--muted)}
+svg.logo .m{fill:var(--c-m)}svg.logo .a{fill:var(--c-1)}svg.logo .b{fill:var(--c-2)}
+.v-light{--c-m:var(--red);--c-1:var(--logo-ink);--c-2:var(--red)}
+.v-fixed{--c-m:#EF4444;--c-1:#000A33;--c-2:#EF4444}
+.v-dark{--c-m:#EF4444;--c-1:#fff;--c-2:#EF4444}
+.v-white{--c-m:#fff;--c-1:#fff;--c-2:#fff}
+.v-navy{--c-m:#000A33;--c-1:#000A33;--c-2:#000A33}
+.v-recol{--c-m:#2563EB;--c-1:#16A34A;--c-2:#16A34A}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.app{display:grid;grid-template-columns:248px minmax(0,1fr);gap:24px;padding:16px;max-width:1480px;margin:0 auto;transition:grid-template-columns .35s cubic-bezier(.2,.8,.2,1)}
+.sbt{margin-left:auto;width:32px;height:32px;border-radius:9px;display:grid;place-items:center;color:var(--muted);flex:none;transition:background .2s,color .2s}
+.sbt:hover{background:var(--panel);color:var(--text)}
+.sbt svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;transition:transform .3s}
+.sb-mini .app{grid-template-columns:72px minmax(0,1fr)}
+.sb-mini .side{padding:16px 10px;overflow-x:hidden}
+.sb-mini .brand{flex-direction:column;gap:10px;padding:2px 0 14px}
+.sb-mini .brand>div:not(.tile),.sb-mini .search,.sb-mini .sub,.sb-mini .nav small,.sb-mini .foot>.mono{display:none!important}
+.sb-mini .sbt{margin:0}.sb-mini .sbt svg{transform:scaleX(-1)}
+.sb-mini .nav a{font-size:0;justify-content:center;padding:6px 0;gap:0}
+.sb-mini .nav a.top.on{box-shadow:none;background:none}
+.sb-mini .foot{justify-content:center}
+.sb-mini #theme button{font-size:0;padding:0;width:26px;min-height:26px}
+.sb-mini #theme button::before{font-size:12px}
+.sb-mini #theme button[data-t=light]::before{content:"☀"}.sb-mini #theme button[data-t=dark]::before{content:"◐"}
+.sb-mini #theme{flex-direction:column}
+.sb-mini .pager{left:calc(50% + 48px)}
+.side{position:sticky;top:16px;height:calc(100vh - 32px);background:var(--card);border-radius:20px;padding:16px 12px;display:flex;flex-direction:column;overflow:auto}
+.brand{display:flex;align-items:center;gap:10px;padding:2px 4px 14px}
+.tile{width:36px;height:36px;border-radius:10px;background:var(--red);display:grid;place-items:center;flex:none}
+.brand b{display:block;font-weight:600;font-size:14px;line-height:1.2}.brand span{font-size:12px;color:var(--muted)}
+.search{display:flex;align-items:center;gap:8px;background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:0 10px;height:38px;margin-bottom:12px}
+.search input{border:0;background:none;outline:none;flex:1;font:inherit;font-size:16px;color:var(--text);height:100%}
+.search kbd{font:11px "Geist Mono",monospace;color:var(--muted);background:var(--seg);border-radius:5px;padding:1px 6px}
+.nav a{display:flex;align-items:center;gap:10px;padding:7px 8px;border-radius:10px;color:var(--text);text-decoration:none;font-size:13.5px}
+.nav a:hover{background:color-mix(in srgb,var(--panel) 70%,transparent)}
+.nav a.top.on{background:var(--panel);box-shadow:0 1px 3px rgba(0,10,51,.06);font-weight:500}
+.nav a i{width:28px;height:28px;border-radius:8px;flex:none;display:grid;place-items:center;border:1px solid var(--line);color:var(--muted);background:var(--panel);transition:color .2s,border-color .2s,background .2s}
+.nav a i svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.nav a:hover i{color:var(--text)}
+.nav a.top.on i{color:var(--red);border-color:color-mix(in srgb,var(--red) 35%,transparent);background:color-mix(in srgb,var(--red) 8%,var(--panel))}
+.nav a small{margin-left:auto;font:11.5px "Geist Mono",monospace;color:var(--muted)}
+.sub{margin:2px 0 6px 22px;border-left:1px solid var(--line);display:none}.sub.open{display:block}
+.sub a{padding:5px 0 5px 18px;border-radius:0;color:var(--muted);font-size:13px;position:relative}
+.sub a.on{color:var(--text);font-weight:500}
+.sub a.on::before{content:"";position:absolute;left:-1px;top:6px;bottom:6px;width:2px;background:var(--red);border-radius:2px}
+.nav .hide{display:none}
+.foot{margin-top:auto;display:flex;align-items:center;justify-content:space-between;padding-top:12px}
+.seg{display:inline-flex;background:var(--seg);border-radius:10px;padding:3px;gap:2px}
+.seg button{padding:5px 11px;border-radius:7px;font-size:12px;color:var(--muted);min-height:28px}
+.seg button[aria-pressed=true]{background:var(--panel);color:var(--text);font-weight:500;box-shadow:0 1px 2px rgba(0,0,0,.06)}
+main{display:flex;flex-direction:column;gap:24px;padding-bottom:120px}
+@media(max-width:900px){.app{grid-template-columns:minmax(0,1fr);padding:10px}.side{position:static;height:auto}.nav .sub,.side .foot,.side .search,.sbt{display:none}.nav{display:flex;gap:4px;overflow-x:auto}.nav a{flex:none}.nav a small{display:none}}
+</style>
+
+<div class="app">
+<aside class="side">
+  <div class="brand"><div class="tile" id="tileMark"></div><div><b>Designsuite.ai</b><span>Brand guidelines · v1.0</span></div><button class="sbt" id="sbToggle" aria-label="Collapse sidebar" aria-expanded="true" title="Collapse sidebar  [ ]"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="M9 4v16M15.5 10 13.5 12l2 2"/></svg></button></div>
+  <label class="search"><svg width="13" height="13" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" style="color:var(--muted)"><circle cx="7" cy="7" r="5"/><path d="m11 11 3.5 3.5"/></svg><input id="q" type="search" placeholder="Search" aria-label="Search sections"><kbd>/</kbd></label>
+  <nav class="nav" id="nav"></nav>
+  <div class="foot">
+    <div class="seg" id="theme"><button data-t="light" aria-pressed="true">Light</button><button data-t="dark" aria-pressed="false">Dark</button></div>
+    <span class="mono">Dec 2026</span>
+  </div>
+</aside>
+
+<main>
+<style>
+.glow{position:relative;overflow:hidden;isolation:isolate;background:linear-gradient(128deg,#FF9C8E 0%,#EF4444 38%,#9C1B45 72%,#140C38 100%)}
+.glow::before,.glow::after{content:"";position:absolute;inset:-20%;z-index:-1;pointer-events:none}
+.glow::before{background:radial-gradient(40% 35% at 12% 8%,rgba(255,255,255,.22),transparent 70%),radial-gradient(45% 40% at 90% 90%,rgba(0,10,51,.55),transparent 70%),linear-gradient(-22deg,transparent 47%,rgba(255,200,160,.85) 55%,rgba(255,228,200,.6) 58%,transparent 66%);filter:blur(28px);animation:drift 14s ease-in-out infinite alternate}
+.glow::after{inset:0;background:radial-gradient(circle,rgba(255,255,255,.55) 1.15px,transparent 1.7px) 0 0/11px 11px;-webkit-mask:linear-gradient(-22deg,transparent 30%,#000 55%,rgba(0,0,0,.5) 75%),linear-gradient(to bottom,transparent 35%,#000);mask:linear-gradient(-22deg,transparent 30%,#000 55%,rgba(0,0,0,.5) 75%),linear-gradient(to bottom,transparent 35%,#000);opacity:.8}
+@keyframes drift{to{transform:translate(4%,-3%) rotate(2deg)}}
+.hero{border-radius:24px;overflow:hidden;background:var(--panel);color:var(--text);padding:32px 40px 16px;display:grid;grid-template-rows:auto 1fr;min-height:min(720px,88vh)}
+.hero-top{display:flex;justify-content:space-between;align-items:center;gap:16px}
+.hero-body{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:end;gap:40px;padding:40px 0 48px}
+.hero h1{font:400 clamp(52px,6.4vw,104px)/.98 "Stack Sans Notch",Geist,sans-serif;letter-spacing:-.045em;margin:0 0 28px}
+.hero p{margin:0 0 28px;max-width:380px;color:var(--muted);font-size:15.5px}
+.go{display:inline-flex;align-items:center;gap:10px;color:var(--text);text-decoration:none;font-size:14px;font-weight:500;border-bottom:1px solid var(--text);padding-bottom:4px}
+.go span{transition:transform .25s}.go:hover span{transform:translateY(3px)}
+.hm{justify-self:end;align-self:center;width:min(440px,100%);aspect-ratio:1;cursor:crosshair}
+.hm svg{width:100%;height:100%;overflow:visible}
+.hm .gd{stroke:var(--line);fill:none;stroke-width:1;stroke-dasharray:1;stroke-dashoffset:1;animation:draw 1.6s .1s cubic-bezier(.6,0,.2,1) forwards}
+.hm .gc{stroke:var(--muted);stroke-opacity:.45;stroke-dasharray:3 4;fill:none;opacity:0;animation:fade .8s .5s forwards}
+.hm .ol{fill:none;stroke:var(--red);stroke-width:.32;stroke-dasharray:1;stroke-dashoffset:1;animation:draw 2.2s .7s cubic-bezier(.5,0,.2,1) forwards}
+.hm .fm{fill:var(--red);opacity:0;animation:fillin .9s 2.7s forwards;transition:fill-opacity .5s}
+@keyframes fillin{to{opacity:1}}
+.hm:hover .fm{fill-opacity:.06}
+.hm .nd{fill:var(--panel);stroke:var(--red);stroke-width:1.2;opacity:0;animation:fade .4s forwards}
+.hm .ctr{stroke:var(--muted);stroke-width:1;opacity:0;animation:fade .6s .6s forwards}
+.hm text{font:10px "Geist Mono",monospace;fill:var(--muted);opacity:0;animation:fade .6s 1.6s forwards}
+@keyframes fade{to{opacity:1}}
+.toc{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));border-top:1px solid var(--line);margin:0 -40px;padding:0 40px}
+.toc a{padding:16px 12px 20px 0;text-decoration:none;color:var(--muted);font-size:13px;display:flex;flex-direction:column;gap:6px;border-right:1px solid transparent;transition:color .2s}
+.toc a small{font:11px "Geist Mono",monospace}
+.toc a:hover,.toc a.on{color:var(--text)}.toc a.on small{color:var(--red)}
+.intro{border-radius:24px;min-height:300px;color:#fff;padding:32px 36px;display:flex;align-items:flex-end;justify-content:space-between;gap:24px;flex-wrap:wrap}
+.intro h2{font-size:96px;font-weight:500;letter-spacing:-.04em;line-height:.9;margin:0}
+.intro p{width:min(320px,100%);margin:0;font-size:14px;opacity:.92}
+@media(max-width:980px){.hero-body{grid-template-columns:1fr}.hm{justify-self:center;width:min(320px,80%);order:-1}.toc{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media(max-width:700px){.hero{padding:20px 20px 8px}.hero-top .mono{display:none}.hm{width:min(260px,75%)}.toc{margin:0 -20px;padding:0 20px}.intro h2{font-size:64px}}
+</style>
+<section class="hero" id="top">
+  <div class="hero-top"><span id="heroLogo"></span><span class="mono">Brand guidelines — v1.0, December 2026</span></div>
+  <div class="hero-body">
+    <div>
+      <h1>Brand<br>guidelines</h1>
+      <p>How Designsuite.ai looks, sounds and ships — one system, designed in Figma and built in code.</p>
+      <a class="go" href="#about">Start reading <span>↓</span></a>
+    </div>
+    <div class="hm" id="heroMark" aria-label="The designsuite.ai symbol with its construction lines"></div>
+  </div>
+</section>
+<style>
+.chap{border-radius:24px;min-height:300px;color:#fff;padding:32px 36px;display:flex;align-items:flex-end;justify-content:space-between;gap:24px;flex-wrap:wrap}
+.chap h2{font:400 96px/.9 "Stack Sans Notch",Geist,sans-serif;letter-spacing:-.045em;margin:0}
+.chap p{width:min(320px,100%);margin:0;font-size:14px;opacity:.92}
+@media(max-width:700px){.chap h2{font-size:56px}}
+.stmt{padding:56px 40px 60px}
+.stmt p{font:400 clamp(28px,3.3vw,46px)/1.12 "Stack Sans Notch",Geist,sans-serif;letter-spacing:-.03em;margin:0;max-width:880px}
+.stmt .mono{display:block;margin-bottom:22px;color:var(--red)}
+.pill{padding:24px;min-height:236px;display:flex;flex-direction:column}
+.pill .top{display:flex;justify-content:space-between;align-items:center}
+.pill .top .mono{color:var(--red)}
+.ibox{width:36px;height:36px;border-radius:10px;border:1px solid color-mix(in srgb,var(--red) 35%,transparent);background:color-mix(in srgb,var(--red) 8%,var(--panel));color:var(--red);display:grid;place-items:center}
+.ibox svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.pill h3,.tone h3{margin:56px 0 8px;font:400 22px/1.1 "Stack Sans Notch",Geist,sans-serif;letter-spacing:-.02em}
+.pill p,.tone>p{margin:0;color:var(--muted);font-size:14px}
+.mv{padding:32px 32px 36px;min-height:240px;display:flex;flex-direction:column}
+.mv .mono{color:var(--red);margin-bottom:auto}
+.mv p{margin:40px 0 0;font:400 clamp(22px,2.2vw,30px)/1.2 "Stack Sans Notch",Geist,sans-serif;letter-spacing:-.02em;max-width:460px}
+.panel.tag{background:var(--red);color:#fff;min-height:300px;display:grid;place-items:center;text-align:center;padding:48px 24px;gap:22px;align-content:center}
+.tag p{margin:0;font:400 clamp(34px,4.6vw,64px)/1.02 "Stack Sans Notch",Geist,sans-serif;letter-spacing:-.04em}
+.tag .cap{color:rgba(255,255,255,.75)}
+.tone{padding:24px;display:flex;flex-direction:column}
+.tone h3{margin-top:0}
+.ex{margin-top:20px;padding-top:16px;border-top:1px dashed var(--line);display:grid;gap:14px}
+.ex div{display:grid;gap:4px}
+.ex .mono{display:flex;align-items:center;gap:6px}
+.ex q{quotes:"“" "”";font-size:14.5px;line-height:1.4}
+.ex .no q{color:var(--muted);text-decoration:line-through;text-decoration-color:color-mix(in srgb,var(--red) 70%,transparent)}
+.ex .yes .mono b{color:#16A34A;font-weight:400}.ex .no .mono b{color:var(--red);font-weight:400}
+@media(max-width:520px){.pill{min-height:0}.pill h3{margin-top:28px}.stmt{padding:36px 24px 40px}.mv{min-height:0;padding:24px}.mv p{margin-top:24px}}
+</style>
+<section class="chap glow" id="intro-open"><h2>Introduction</h2><p>Who we are, what we ship and how we sound. Start here — everything else is built on it.</p></section>
+
+<section class="sec" data-ch="intro" id="about" data-t="About">
+  <div class="head"><h2>About</h2><div><p>Designsuite.ai is a design-to-code shipping studio. One team designs your product and ships the front end, so what you approve in Figma is exactly what users see in the browser.</p></div></div>
+  <div class="panel stmt"><span class="mono">/ About us</span><p>Designed and shipped by the same hands. No Figma handoff — just production-ready front-end code.</p></div>
+  <div class="row r4" id="pillars"></div>
+</section>
+
+<section class="sec" data-ch="intro" id="mission" data-t="Mission & vision">
+  <div class="head"><h2>Mission &amp; vision</h2><div><p>What we do every day, and the standard every release is held to.</p></div></div>
+  <div class="row r2" style="margin-top:0">
+    <div class="panel mv"><span class="mono">/ Mission</span><p>One team that designs your product and ships the front end.</p></div>
+    <div class="panel mv"><span class="mono">/ Vision</span><p>What you approve in Figma is exactly what users see in the browser — on every product we touch.</p></div>
+  </div>
+  <div class="panel tag" style="margin-top:8px"><div id="tagMark"></div><p>Pixel-perfect design.<br>Production-ready code.</p><span class="mono cap" style="position:static">Our promise</span></div>
+</section>
+
+<section class="sec" data-ch="intro" id="tone" data-t="Tone of voice">
+  <div class="head"><h2>Tone of voice</h2><div><p>We talk like the people doing the work: direct, practical and allergic to jargon.</p></div></div>
+  <div class="row r4" id="tones" style="margin-top:0"></div>
+</section>
+
+<section class="chap glow" style="background-position:0 100%"><h2>Logo</h2><p>One symbol, one wordmark, five colourways. Every file you need is here — copy it or download it.</p></section>
+
+<style>
+.sec{background:var(--card);border-radius:24px;padding:8px;opacity:0;transform:translateY(24px);transition:opacity .7s,transform .7s cubic-bezier(.2,.8,.2,1)}
+.sec.in{opacity:1;transform:none}
+.sec>.head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,420px);gap:24px;padding:24px 24px 30px}
+.head h2{margin:0;font:400 40px/1.05 "Stack Sans Notch",Geist,sans-serif;letter-spacing:-.03em}
+.head p{margin:0 0 8px;color:var(--muted);font-size:14px;line-height:1.55}
+.panel{background:var(--panel);border-radius:18px;position:relative;overflow:hidden}
+.panel.glow{background:linear-gradient(128deg,#FF9C8E 0%,#EF4444 38%,#9C1B45 72%,#140C38 100%)}
+.panel>.cap{position:absolute;left:16px;bottom:12px}
+.chips{position:absolute;left:16px;top:16px;display:flex;gap:6px;z-index:2;flex-wrap:wrap}
+.chip{height:30px;padding:0 13px;border-radius:15px;font-size:12px;font-weight:500;border:1px solid var(--line);background:var(--panel)}
+.chip[aria-pressed=true]{background:var(--red);color:#fff;border-color:var(--red)}
+.row{display:grid;gap:8px;margin-top:8px}
+.r2{grid-template-columns:repeat(2,minmax(0,1fr))}.r3{grid-template-columns:repeat(3,minmax(0,1fr))}.r4{grid-template-columns:repeat(4,minmax(0,1fr))}
+@media(max-width:800px){.sec>.head{grid-template-columns:1fr}.r3,.r4{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.r2,.r3,.r4{grid-template-columns:1fr}}
+/* construction */
+#cons svg{display:block;width:100%;height:auto;max-height:660px;padding:8px 0}
+#cons .lyr{transition:opacity .4s}#cons .lyr.off{opacity:0}
+#cons .draw{stroke-dasharray:1;stroke-dashoffset:1}
+.sec.in #cons .draw{animation:draw 1.6s cubic-bezier(.6,0,.2,1) forwards}
+@keyframes draw{to{stroke-dashoffset:0}}
+#cons text{font:12px "Geist Mono",monospace;fill:var(--text)}#cons text.s{font:12px Geist,sans-serif;fill:var(--muted)}
+</style>
+<section class="sec" data-ch="logo" id="construction" data-t="Construction">
+  <div class="head"><h2>Construction</h2><div><p>Four identical petals, each a quarter circle turned 90° from the last. Where they meet, a four-point spark opens. The centre always stays empty.</p><p>Toggle the layers to see how it’s built.</p></div></div>
+  <div class="panel" id="cons">
+    <div class="chips"><button class="chip" data-l="geo" aria-pressed="true">Geometry</button><button class="chip" data-l="grid" aria-pressed="true">Grid</button><button class="chip" data-l="clear" aria-pressed="false">Clearspace</button></div>
+    <svg viewBox="0 0 1120 640" id="consSvg" aria-label="Logo construction diagram"></svg>
+    <span class="cap mono" id="consCap">Geometry · Grid</span>
+  </div>
+</section>
+
+<style>
+.stage{height:360px;background:var(--red);display:grid;place-items:center}
+.stage .glow{position:absolute;inset:-30% 0 0;opacity:.2}
+.stage svg{width:min(340px,64%);height:auto;position:relative;display:block}
+#motionLogo{display:grid;place-items:center;width:100%}
+.replay{position:absolute;right:16px;top:16px;height:32px;padding:0 14px;border-radius:16px;background:rgba(255,255,255,.12);color:#fff;font-size:12px;font-weight:500}
+.replay:hover{background:rgba(255,255,255,.2)}
+.stage .spin{transform-box:view-box;transform-origin:45px 45px;will-change:transform}
+.kf.on{box-shadow:inset 0 0 0 1.5px var(--red)}
+.kf svg .spin{transform-box:view-box;transform-origin:45px 45px}
+.time{position:absolute;left:16px;bottom:12px;color:rgba(255,255,255,.6)}
+.kf{height:128px;display:grid;place-items:center}
+.kf .cap{display:flex;justify-content:space-between;right:14px;left:14px}
+.kf svg{margin-top:-24px;width:min(130px,80%);height:auto}
+.track{height:4px;border-radius:2px;background:var(--line);margin:22px 4px 8px;overflow:hidden}
+.track i{display:block;height:100%;width:0;background:var(--red);border-radius:2px}
+.kf{transition:box-shadow .3s}
+.tl{padding:6px 4px 10px}
+</style>
+<section class="sec" data-ch="logo" id="motion" data-t="Motion">
+  <div class="head"><h2>Motion</h2><div><p>One slow, full turn of the symbol. The wordmark holds still. Here it follows your scroll — down to turn, up to rewind.</p></div></div>
+  <div class="panel stage" id="stage"><div class="glow"></div><div id="motionLogo"></div><button class="replay" id="replay">↻&nbsp; Replay</button><span class="time mono" id="clock">00:00.00</span></div>
+  <div class="row r4" id="kfs" style="grid-template-columns:repeat(auto-fit,minmax(150px,1fr))"></div>
+  <div class="tl"><div class="track"><i id="prog"></i></div><span class="mono" id="mlab">360° · 2.4 s · linked to scroll</span></div>
+</section>
+
+<style>
+.copyable{cursor:copy;transition:transform .25s}
+.copyable:hover{transform:scale(1.03)}
+.lockup{height:380px;display:grid;place-items:center;transition:background .35s}
+#lockLogo{width:min(380px,76%)}#lockLogo svg{width:100%;height:auto;display:block}
+.lockup .seg{position:absolute;left:16px;top:16px;z-index:2}
+.lockup.dark{background:#000A33}.lockup.brand{background:#EF4444}.lockup.glow .cap{color:#fff}
+.lockup.dark .cap,.lockup.brand .cap{color:rgba(255,255,255,.75)}
+.half{height:262px;display:grid;place-items:center}
+.act{position:absolute;left:0;right:0;bottom:0;display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);border-top:1px solid var(--line);background:var(--panel);z-index:3}
+.act button{height:54px;display:flex;align-items:center;justify-content:center;gap:9px;font-size:14px;font-weight:500;color:var(--text);border-right:1px solid var(--line);transition:background .2s,color .2s}
+.act button:last-of-type{border-right:0}
+.act button:hover{background:var(--card);color:var(--red)}
+.act svg,.mini svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.half .act button{font-size:13px;gap:7px;white-space:nowrap}
+.has-act{padding-bottom:54px}.has-act>.cap{bottom:68px}
+.lockup.has-act{height:440px}.half.has-act{height:318px}
+.no-dl [data-a^="d"]{display:none!important}.no-dl #kitBtn{display:none}
+.act.inline{position:static;grid-auto-flow:row;grid-template-columns:1fr 1fr;border:1px solid var(--line);border-radius:10px;overflow:hidden;margin-top:auto}
+.act.inline button{height:42px;font-size:12.5px;gap:6px;white-space:nowrap;border-right:1px solid var(--line);border-bottom:1px solid var(--line)}
+.act.inline button:nth-child(2n){border-right:0}.act.inline button:nth-last-child(-n+2){border-bottom:0}
+.no-dl .act.inline button{border-bottom:0}
+.mini{display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end}
+.mini button{height:34px;padding:0 11px;border-radius:8px;border:1px solid var(--line);background:var(--panel);font-size:12px;font-weight:500;display:inline-flex;align-items:center;gap:6px}
+.mini button:hover{border-color:var(--red);color:var(--red)}
+.mini button svg{width:14px;height:14px}
+.kitbar{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;padding:18px 20px;margin-bottom:8px}
+.kitbar b{font-weight:500;display:block}.kitbar small{color:var(--muted);font-size:13px}
+#kitBtn{height:44px;padding:0 20px;border-radius:10px;background:var(--red);color:#fff;font-size:14px;font-weight:500;display:inline-flex;align-items:center;gap:8px}
+#kitBtn svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+#kitBtn[disabled]{opacity:.7;cursor:progress}
+@media(max-width:700px){.act{grid-auto-flow:row;grid-template-columns:1fr 1fr}.act button{height:46px;font-size:12.5px;border-bottom:1px solid var(--line)}.act button:nth-child(2n){border-right:0}.has-act{padding-bottom:92px}.has-act>.cap{bottom:104px}.lockup.has-act{height:420px}.half.has-act{height:330px}.dlr{grid-template-columns:44px minmax(0,1fr)}.dlr .mini{grid-column:1/-1;justify-content:flex-start}}
+.toast{position:fixed;left:50%;bottom:92px;transform:translate(-50%,20px);background:var(--red);color:#fff;padding:9px 16px;border-radius:18px;font-size:13px;font-weight:500;opacity:0;transition:.3s;pointer-events:none;z-index:20}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+</style>
+<section class="sec" data-ch="logo" id="logos" data-t="Logos">
+  <div class="head"><h2>Logos</h2><div><p>The lockup is the default. Use the symbol alone when the name is already nearby — app icons, avatars, favicons. Use the wordmark alone only in wide, short spaces.</p></div></div>
+  <div class="panel lockup has-act" id="lockPanel">
+    <div class="seg" id="lockTabs"><button data-k="" aria-pressed="true">Default</button><button data-k="dark" aria-pressed="false">Inverse</button><button data-k="brand" aria-pressed="false">Brand</button><button data-k="glow" aria-pressed="false">Glow</button></div>
+    <div class="copyable" id="lockLogo" data-copy="lockup" role="button" tabindex="0" aria-label="Copy lockup SVG"></div>
+    <span class="cap mono">Primary lockup</span>
+    <div class="act" id="actLock" data-t="lockup" data-v="light"></div>
+  </div>
+  <div class="row r2">
+    <div class="panel half has-act"><div class="copyable" id="symLogo" data-copy="symbol" role="button" tabindex="0" aria-label="Copy symbol SVG"></div><span class="cap mono">Symbol</span><div class="act" data-t="symbol" data-v="light"></div></div>
+    <div class="panel half has-act"><div class="copyable" id="wmLogo" data-copy="wordmark" role="button" tabindex="0" aria-label="Copy wordmark SVG"></div><span class="cap mono">Wordmark</span><div class="act" data-t="wordmark" data-v="light"></div></div>
+  </div>
+</section>
+
+<style>
+.pg{display:grid;grid-template-columns:minmax(0,1fr) 280px;gap:8px}
+.preview{height:482px;display:grid;place-items:center;transition:background .35s;background-size:cover;background-position:center}
+.preview .cap{color:rgba(255,255,255,.85)}.preview.lightbg .cap{color:var(--muted)}
+#pgLogo svg{transition:width .2s}
+.ctrl{padding:16px;display:flex;flex-direction:column;gap:10px}
+.ctrl h4{margin:6px 0 0;font-size:12px;font-weight:500}
+.sw{display:grid;grid-template-columns:repeat(5,42px);gap:8px}
+.sw button{width:42px;height:42px;border-radius:10px;border:1px solid var(--line);position:relative}
+.sw button[aria-pressed=true]{box-shadow:0 0 0 2px var(--panel),0 0 0 3.5px var(--text)}
+.drop{border:1px dashed var(--line);border-radius:10px;height:42px;display:flex;align-items:center;justify-content:center;font-size:12px;color:var(--muted);cursor:pointer}
+.drop.over{border-color:var(--red);color:var(--red)}
+.range{display:flex;justify-content:space-between;align-items:center}
+input[type=range]{width:100%;accent-color:var(--red);height:24px}
+.btn{height:42px;border-radius:10px;background:var(--red);color:#fff;font-size:13px;font-weight:500;margin-top:auto}
+
+@media(max-width:800px){.pg{grid-template-columns:1fr}.preview{height:340px}}
+</style>
+<section class="sec" data-ch="logo" id="playground" data-t="Playground">
+  <div class="head"><h2>Playground</h2><div><p>Drop the logo on any colour or your own image. It switches between Red, Ink and White on its own — the same way it should in production.</p></div></div>
+  <div class="pg">
+    <div class="panel preview" id="preview"><div id="pgLogo"></div><span class="cap mono" id="pgCap"></span></div>
+    <div class="panel ctrl">
+      <h4>Background</h4><div class="sw" id="swatches"></div>
+      <label class="drop" id="drop">⤒&nbsp; Drop or choose an image<input id="file" type="file" accept="image/*" hidden></label>
+      <h4>Logo</h4><div class="seg" id="pgType"><button data-v="lockup" aria-pressed="true">Lockup</button><button data-v="symbol" aria-pressed="false">Symbol</button><button data-v="wordmark" aria-pressed="false">Wordmark</button></div>
+      <h4>Colour</h4><div class="seg" id="pgCol"><button data-v="auto" aria-pressed="true">Auto</button><button data-v="light" aria-pressed="false">Red</button><button data-v="navy" aria-pressed="false">Ink</button><button data-v="white" aria-pressed="false">White</button></div>
+      <div class="range"><h4>Size</h4><span class="mono" id="sizeVal">64%</span></div>
+      <input id="size" type="range" min="20" max="100" value="64" aria-label="Logo size">
+      <div class="act inline" id="actPg" data-t="lockup" data-v="white"></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.cs{height:442px;display:grid;place-items:center}
+.cs svg{width:min(620px,92%)}
+.minrow{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);gap:8px}
+.min{min-height:280px;display:flex;align-items:center;justify-content:space-between;gap:24px 20px;padding:40px 40px 64px;flex-wrap:wrap}
+.min figure{margin:0;display:grid;grid-template-rows:64px auto;align-items:end;justify-items:start;gap:14px}
+.min figure svg{display:block}
+.min figcaption{white-space:nowrap}
+@media(max-width:1100px){.minrow{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:520px){.min{min-height:0;justify-content:flex-start;padding:28px 24px 56px;gap:20px 24px}}
+.min .lo{color:var(--red)}
+</style>
+<section class="sec" data-ch="logo" id="clearspace" data-t="Clearspace">
+  <div class="head"><h2>Clearspace</h2><div><p>Keep one petal (x) of empty space on every side. Nothing gets in — no type, no image edge, no other logos.</p></div></div>
+  <div class="panel cs"><svg id="csSvg" viewBox="0 0 620 300" aria-label="Clearspace diagram"></svg><span class="cap mono">x = ½ symbol height</span></div>
+</section>
+
+<section class="sec" data-ch="logo" id="minimum-size" data-t="Minimum size">
+  <div class="head"><h2>Minimum size</h2><div><p>The lockup holds down to 64 px on screen and 18 mm in print. Go smaller and switch to the symbol — it still reads at 16 px.</p></div></div>
+  <div class="minrow">
+    <div class="panel min" id="minLock"><span class="cap mono">Lockup</span></div>
+    <div class="panel min" id="minSym"><span class="cap mono">Symbol</span></div>
+  </div>
+</section>
+
+<style>
+.cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-radius:18px;overflow:hidden}
+.cols>div{height:262px;display:grid;place-items:center;position:relative;padding:32px 32px 52px;overflow:hidden}
+.cols .lg{width:min(190px,64%)}
+.cols .lg svg{display:block;width:100%!important;height:auto}
+.cols .cap{position:absolute;left:20px;bottom:16px}
+.cols>div.copyable:hover{transform:none}.cols>div.copyable:hover .lg{transform:scale(1.04)}.cols .lg{transition:transform .25s}
+.cols .dk .cap{color:rgba(255,255,255,.8)}
+@media(max-width:700px){.cols{grid-template-columns:repeat(2,minmax(0,1fr))}.cols>div{height:180px;padding:24px 20px 44px}.cols .lg{width:min(150px,78%)}.cols .cap{left:14px;bottom:12px}}
+</style>
+<section class="sec" data-ch="logo" id="logo-colours" data-t="Logo colours">
+  <div class="head"><h2>Logo colours</h2><div><p>Red and Ink on light grounds. All white on Ink, Red and the glow. Ink on Paper when red would shout.</p></div></div>
+  <div class="cols" id="cols"></div>
+</section>
+
+<style>
+.use{height:362px;padding:20px;display:flex;flex-direction:column}
+.use .txt{margin-top:auto;padding-top:16px}
+.use h3{margin:0 0 4px;font-size:14px;font-weight:500}
+.use .cap{position:static;display:block;font:12px/1.45 Geist,sans-serif;color:var(--muted)}
+.bar{background:var(--seg);border-radius:12px;padding:10px;margin-top:20px}
+.tabs{display:flex;gap:4px;min-width:0}
+.tab{background:var(--panel);border-radius:9px;height:34px;display:flex;align-items:center;gap:8px;padding:0 10px;font-size:12px;white-space:nowrap;min-width:0;flex:1 1 auto}
+.tab svg{flex:none;width:16px;height:16px}
+.tab .tt{overflow:hidden;text-overflow:ellipsis;min-width:0}
+.tab.x{flex:0 1 auto}
+.tab.x{background:none;color:var(--muted)}
+.url{background:var(--panel);border-radius:8px;height:32px;margin-top:8px;display:flex;align-items:center;padding:0 12px;font-size:12px;color:var(--muted)}
+.apps{display:grid;grid-template-columns:repeat(4,minmax(0,56px));gap:14px;justify-content:center;margin-top:24px}
+.apps i{width:100%;aspect-ratio:1;border-radius:26%;background:rgba(255,255,255,.28);display:grid;place-items:center}
+.apps i.on{background:var(--red);box-shadow:0 0 0 1.5px rgba(255,255,255,.55),0 10px 22px rgba(60,0,20,.35)}
+.use.glow h3,.use.glow .cap{color:#fff}
+.post{border:1px solid var(--line);border-radius:12px;padding:14px;margin-top:20px;font-size:12.5px}
+.who{display:flex;gap:10px;align-items:center;margin-bottom:10px}
+.av{width:40px;height:40px;border-radius:50%;background:var(--red);display:grid;place-items:center;flex:none}
+.who b{display:block;font-size:13px}.who span{color:var(--muted);font-size:12px}
+</style>
+<section class="sec" data-ch="logo" id="in-use" data-t="In use">
+  <div class="head"><h2>In use</h2><div><p>Where space is tight, the symbol carries the brand — browser tabs, home screens, profile pictures. The name is never far away.</p></div></div>
+  <div class="row r3" style="margin-top:0">
+    <div class="panel use"><div class="bar"><div class="tabs"><div class="tab" id="favTab"><span class="tt">designsuite.ai — Studio</span><span style="color:var(--muted);margin-left:auto">×</span></div><div class="tab x"><span class="tt">Inbox (3)</span></div></div><div class="url">designsuite.ai/studio</div></div><div class="txt"><h3>Favicon</h3><span class="cap">Red symbol, reads at 16 px in a busy tab bar</span></div></div>
+    <div class="panel use glow"><div class="apps" id="apps"></div><div class="txt"><h3>App icon</h3><span class="cap">Red tile, white symbol</span></div></div>
+    <div class="panel use"><div class="post"><div class="who"><div class="av" id="avMark"></div><div><b>designsuite.ai</b><span>@designsuite · 2h</span></div></div>Your brand, handed over properly — construction, motion and every version in one link.</div><div class="txt"><h3>Avatar</h3><span class="cap">Red disc, white symbol</span></div></div>
+  </div>
+</section>
+
+<style>
+.mis{height:262px;display:grid;place-items:center}
+.mis>div{width:min(170px,70%)}
+.mis .cap{display:flex;align-items:center;gap:8px;font:12px Geist,sans-serif;color:var(--text)}
+.mis .cap::before{content:"✕";width:18px;height:18px;border-radius:50%;background:var(--red);color:#fff;font-size:10px;font-weight:600;display:grid;place-items:center}
+.mis.glow .cap{color:#fff}
+</style>
+<section class="sec" data-ch="logo" id="misuse" data-t="Misuse">
+  <div class="head"><h2>Misuse</h2><div><p>Ship the logo exactly as drawn. No stretching, rotating, outlines, new colours, rearranging, effects, low contrast or crowding.</p></div></div>
+  <div class="row r4" id="mis" style="margin-top:0"></div>
+</section>
+
+<style>
+.pager{position:fixed;left:calc(50% + 136px);bottom:24px;transform:translateX(-50%);display:flex;align-items:center;gap:10px;background:var(--panel);border:1px solid var(--line);border-radius:24px;height:46px;padding:0 6px;box-shadow:0 8px 24px rgba(0,10,51,.12);z-index:10;font-size:12.5px;white-space:nowrap}
+.pager button{width:36px;height:36px;border-radius:50%;color:var(--muted)}.pager button:hover{background:var(--seg);color:var(--text)}
+.pager i{width:24px;height:24px;border-radius:7px;display:grid;place-items:center;color:var(--red);border:1px solid color-mix(in srgb,var(--red) 35%,transparent);background:color-mix(in srgb,var(--red) 8%,var(--panel))}
+.pager i svg{width:14px;height:14px;fill:none;stroke:currentColor}
+.pager span{color:var(--muted)}.pager b{font-weight:500}
+@media(max-width:900px){.pager{left:50%}}
+footer{display:flex;justify-content:space-between;color:var(--muted);font-size:12px;padding:0 8px}
+</style>
+<style>
+.swc{display:flex;flex-direction:column;overflow:hidden}
+.swc .blk{height:190px;padding:18px;display:flex;flex-direction:column;justify-content:space-between;cursor:copy;transition:filter .2s}
+.swc .blk:hover{filter:brightness(1.04)}
+.swc .blk b{font:400 22px/1.1 "Stack Sans Notch",Geist,sans-serif;letter-spacing:-.02em}
+.swc .blk span{font:11px "Geist Mono",monospace;opacity:.8}
+.swc dl{margin:0;padding:14px 18px 18px;display:grid;grid-template-columns:auto 1fr;gap:8px 14px;font-size:13px}
+.swc dt{font:11px "Geist Mono",monospace;color:var(--muted);padding-top:2px}.swc dd{margin:0}
+.tints{padding:20px;display:grid;gap:18px}
+.trow{display:grid;grid-template-columns:90px minmax(0,1fr);gap:16px;align-items:center}
+.trow>span{font-size:13px;font-weight:500}
+.tcells{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));border-radius:12px;overflow:hidden}
+.tcells button{height:84px;padding:8px 10px;text-align:left;display:flex;flex-direction:column;justify-content:space-between;font:10.5px "Geist Mono",monospace;position:relative}
+.tcells button.base::after{content:"BASE";position:absolute;right:8px;top:8px;font-size:9px;opacity:.85}
+.tcells button:hover{outline:2px solid var(--text);outline-offset:-2px;z-index:1}
+@media(max-width:800px){.trow{grid-template-columns:1fr}.tcells{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.prop{padding:28px}
+.pbar{display:flex;height:120px;border-radius:14px;overflow:hidden;border:1px solid var(--line)}
+.pbar div{display:flex;align-items:flex-end;padding:12px;font:11px "Geist Mono",monospace}
+.plab{display:flex;margin-top:12px;font-size:13px}.plab div{padding-right:8px}.plab b{display:block;font:400 26px/1 "Stack Sans Notch",Geist,sans-serif;margin-bottom:4px}
+.cr{min-height:180px;padding:20px;display:flex;flex-direction:column;justify-content:space-between}
+.cr p{margin:0;font:400 26px/1.1 "Stack Sans Notch",Geist,sans-serif;letter-spacing:-.02em}
+.cr span{font:11px "Geist Mono",monospace;opacity:.85}
+.tf{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:8px}
+.aa{min-height:420px;display:grid;place-items:center;font:400 clamp(140px,16vw,240px)/1 "Stack Sans Notch",Geist,sans-serif;letter-spacing:-.05em;color:var(--red)}
+.tfi{padding:28px;display:flex;flex-direction:column;gap:18px}
+.tfi h3{margin:0;font:400 34px/1 "Stack Sans Notch",Geist,sans-serif;letter-spacing:-.03em}
+.tfi p{margin:0;color:var(--muted);font-size:14px}
+.wts{display:flex;flex-wrap:wrap;gap:6px 18px;font-family:"Stack Sans Notch",Geist,sans-serif;font-size:20px}
+.wts span small{display:block;font:10.5px "Geist Mono",monospace;color:var(--muted)}
+.chars{font:400 22px/1.4 "Stack Sans Notch",Geist,sans-serif;letter-spacing:-.01em;word-break:break-all;margin:0}
+@media(max-width:800px){.tf{grid-template-columns:1fr}.aa{min-height:240px}}
+.sup{padding:28px;display:flex;flex-direction:column;gap:14px;min-height:340px}
+.sup .big{font-size:88px;line-height:1;letter-spacing:-.03em;color:var(--red)}
+.sup h3{margin:0;font-size:22px;font-weight:500}
+.sup p{margin:0;color:var(--muted);font-size:14px}
+.sup .smp{margin-top:auto;color:var(--text);font-size:17px;line-height:1.5}
+.hier{padding:8px 28px}
+.hrow{display:grid;grid-template-columns:minmax(0,1fr) 260px;gap:24px;align-items:end;padding:22px 0;border-bottom:1px solid var(--line)}
+.hrow:last-child{border:0}
+.hrow .spec{font:11px/1.6 "Geist Mono",monospace;color:var(--muted)}.hrow .spec b{display:block;color:var(--text);font-weight:400}
+@media(max-width:800px){.hrow{grid-template-columns:1fr;gap:8px}}
+.rule{padding:22px}.rule h3{margin:0 0 6px;font:400 20px/1.1 "Stack Sans Notch",Geist,sans-serif}.rule p{margin:0;color:var(--muted);font-size:14px}
+.pat{height:360px;transition:background .3s}
+.pat svg{position:absolute;inset:0;width:100%;height:100%}
+.pat .seg{position:absolute;left:16px;top:16px;z-index:2}
+.spk{width:1em;height:1em;display:inline-block;vertical-align:-.12em;color:var(--red)}
+.use2{padding:24px;min-height:220px;display:flex;flex-direction:column}
+.use2 .mono{margin-top:auto}
+.use2 ul{list-style:none;margin:0;padding:0;display:grid;gap:10px;font-size:18px}
+.use2 li{display:flex;align-items:center;gap:10px}
+.use2 .hl{font:400 30px/1.1 "Stack Sans Notch",Geist,sans-serif;letter-spacing:-.02em;margin:0}
+.cur{animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+.grid12{padding:40px 48px;position:relative;min-height:420px}
+.gov{position:absolute;inset:0 48px;display:grid;grid-template-columns:repeat(12,1fr);gap:12px;pointer-events:none;transition:opacity .3s}
+.gov i{background:color-mix(in srgb,var(--red) 7%,transparent);border-inline:1px solid color-mix(in srgb,var(--red) 18%,transparent)}
+.gov.off{opacity:0}
+.grid12 .lbl{font:12px "Geist Mono",monospace;color:var(--red)}
+.grid12 h3{font:400 clamp(28px,3.4vw,44px)/1.05 "Stack Sans Notch",Geist,sans-serif;letter-spacing:-.03em;margin:12px 0 28px;max-width:640px;position:relative}
+.svc{position:relative;border-top:1px solid color-mix(in srgb,var(--text) 15%,transparent)}
+.svc div{display:grid;grid-template-columns:28px 1fr auto;gap:10px;padding:16px 0;border-bottom:1px solid color-mix(in srgb,var(--text) 15%,transparent);font-size:16px}
+.svc span{color:var(--red)}.svc small{font:12px "Geist Mono",monospace;color:var(--muted)}
+.gtog{position:absolute;right:16px;top:16px;z-index:2}
+.specs{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+.specs span{background:var(--panel);border:1px solid var(--line);border-radius:999px;padding:6px 12px;font:11.5px "Geist Mono",monospace}
+@media(max-width:600px){.grid12{padding:28px 20px}.gov{inset:0 20px;grid-template-columns:repeat(4,1fr)}.gov i:nth-child(n+5){display:none}}
+.post{aspect-ratio:1;padding:26px;display:flex;flex-direction:column;justify-content:space-between;position:relative;overflow:hidden}
+.post .mono{font-size:11.5px}
+.post h4{margin:0;font:400 clamp(24px,2.4vw,34px)/1.05 "Stack Sans Notch",Geist,sans-serif;letter-spacing:-.03em}
+.post .num{font:400 clamp(72px,9vw,120px)/.9 "Stack Sans Notch",Geist,sans-serif;letter-spacing:-.05em}
+.post .ft{display:flex;justify-content:space-between;align-items:flex-end;gap:12px;font-size:12.5px}
+.post.p1{background:#F0EDEB;color:#000A33}.post.p1 .mono{color:#EF4444}
+.post.p2{background:#EF4444;color:#fff}.post.p2 .mono{color:rgba(255,255,255,.85)}
+.post.p3{background:#fff;color:#000A33;border:1px solid var(--line)}.post.p3 .mono{color:#EF4444}
+.stories{display:grid;grid-template-columns:repeat(2,minmax(0,200px)) minmax(0,1fr);gap:8px;align-items:stretch}
+.story{aspect-ratio:9/16;border-radius:18px;padding:18px;display:flex;flex-direction:column;justify-content:space-between;overflow:hidden;position:relative}
+.story h4{margin:0;font:400 26px/1.05 "Stack Sans Notch",Geist,sans-serif;letter-spacing:-.03em}
+.story .bar{display:flex;gap:4px}.story .bar i{flex:1;height:2px;border-radius:2px;background:currentColor;opacity:.4}.story .bar i:first-child{opacity:1}
+.story .cta{align-self:center;border-radius:999px;padding:8px 16px;font-size:12px;font-weight:500}
+.prof{padding:16px;display:flex;flex-direction:column}
+.cover{aspect-ratio:4/1;border-radius:12px;position:relative;overflow:hidden;display:flex;align-items:center;padding:0 6%;color:#fff}
+.cover p{margin:0;font:400 clamp(16px,2vw,26px)/1.05 "Stack Sans Notch",Geist,sans-serif;letter-spacing:-.02em}
+.pav{width:72px;height:72px;border-radius:50%;background:#EF4444;border:4px solid var(--panel);margin:-36px 0 0 20px;display:grid;place-items:center;position:relative}
+.prof b{display:block;margin:10px 0 2px 4px}.prof .mono{margin-left:4px}
+.prof p.bio{margin:10px 4px 0;font-size:13.5px}
+@media(max-width:900px){.stories{grid-template-columns:repeat(2,minmax(0,1fr))}.stories .prof{grid-column:1/-1}}
+table.fmt{width:100%;border-collapse:collapse;font-size:14px}
+.fmt th{text-align:left;font:11px "Geist Mono",monospace;color:var(--muted);font-weight:400;padding:14px 20px;border-bottom:1px solid var(--line)}
+.fmt td{padding:14px 20px;border-bottom:1px solid var(--line)}.fmt tr:last-child td{border:0}
+.fmt td:nth-child(3){font-family:"Geist Mono",monospace;font-size:12.5px}
+@media(max-width:600px){.fmt thead{display:none}.fmt tr{display:grid;grid-template-columns:auto auto 1fr;gap:2px 12px;padding:14px 18px;border-bottom:1px solid var(--line)}.fmt tr:last-child{border:0}.fmt td{border:0;padding:0}.fmt td:nth-child(1){font-weight:500}.fmt td:nth-child(3){text-align:right}.fmt td:nth-child(4){grid-column:1/-1;color:var(--muted);font-size:13px;margin-top:4px}
+.tcells button.base::after{display:none}.cover p{font-size:13px}}
+.aip{padding:24px;min-height:230px;display:flex;flex-direction:column}
+.aip h3{margin:44px 0 8px;font:400 22px/1.1 "Stack Sans Notch",Geist,sans-serif}
+.aip p{margin:0;color:var(--muted);font-size:14px}
+.draft{display:inline-flex;align-items:center;gap:6px;font:11px "Geist Mono",monospace;color:var(--red);background:color-mix(in srgb,var(--red) 8%,var(--panel));border:1px solid color-mix(in srgb,var(--red) 30%,transparent);border-radius:999px;padding:4px 10px;margin-top:10px}
+.dd{padding:24px}
+.dd h3{margin:0 0 14px;font-size:15px;font-weight:500;display:flex;align-items:center;gap:8px}
+.dd ul{margin:0;padding:0;list-style:none;display:grid;gap:12px;font-size:14px}
+.dd li{display:grid;grid-template-columns:20px 1fr;gap:8px}
+.dd .y li::before{content:"✓";color:#16A34A}.dd .n li::before{content:"✕";color:var(--red)}
+.pk{padding:20px;display:flex;flex-direction:column;gap:12px}
+.pk header{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.pk h3{margin:0;font-size:15px;font-weight:500}
+.pk pre{margin:0;background:var(--card);border-radius:12px;padding:14px;font:12px/1.6 "Geist Mono",monospace;white-space:pre-wrap;color:var(--text)}
+.cbtn{height:32px;padding:0 14px;border-radius:8px;border:1px solid var(--line);font-size:12px;font-weight:500;background:var(--panel)}
+.cbtn:hover{border-color:var(--red);color:var(--red)}
+.chk{padding:8px 24px}
+.chk label{display:grid;grid-template-columns:22px 1fr;gap:10px;padding:14px 0;border-bottom:1px solid var(--line);font-size:14.5px;cursor:pointer}
+.chk label:last-child{border:0}
+.chk input{width:18px;height:18px;accent-color:var(--red);margin:1px 0 0}
+.chk input:checked+span{color:var(--muted);text-decoration:line-through}
+.chkfoot{display:flex;justify-content:space-between;align-items:center;padding:0 4px 4px}
+.dl{padding:8px 20px}
+.dlr{display:grid;grid-template-columns:44px minmax(0,1fr) auto auto;gap:14px;align-items:center;padding:14px 0;border-bottom:1px solid var(--line)}
+.dlr:last-child{border:0}
+.dlr .pv{width:44px;height:44px;border-radius:10px;background:var(--card);display:grid;place-items:center}
+.dlr b{font-weight:500;font-size:14.5px;display:block}.dlr small{color:var(--muted);font-size:12.5px}
+@media(max-width:600px){.dlr{grid-template-columns:44px minmax(0,1fr) auto}.dlr .mono{display:none}}
+.close{background:var(--red);color:#fff;min-height:320px;display:grid;place-items:center;text-align:center;padding:48px 24px;align-content:center;gap:18px;margin-top:8px}
+.close h3{margin:0;font:400 clamp(36px,5vw,72px)/1 "Stack Sans Notch",Geist,sans-serif;letter-spacing:-.04em}
+.close p{margin:0;opacity:.9;font-size:15px}
+.panel.close{background:var(--red)}
+</style>
+
+<section class="chap glow" style="background-position:20% 0"><h2>Colour</h2><p>Four colours, one voice. Red signals, Navy speaks, Paper and Ink give it room.</p></section>
+
+<section class="sec" data-ch="colour" id="primary-colours" data-t="Primary colours">
+  <div class="head"><h2>Primary colours</h2><div><p>Red is the signal — the mark, key actions, moments of emphasis. Navy carries the words. Paper and Ink give everything room to breathe.</p><p>Click any colour to copy its HEX.</p></div></div>
+  <div class="row r4" id="prim" style="margin-top:0"></div>
+</section>
+
+<section class="sec" data-ch="colour" id="tints" data-t="Tints & shades">
+  <div class="head"><h2>Tints &amp; shades</h2><div><p>For UI states, charts and illustration. Use these steps only — no in-between values.</p></div></div>
+  <div class="panel tints" id="tintRows"></div>
+</section>
+
+<section class="sec" data-ch="colour" id="proportion" data-t="Proportion">
+  <div class="head"><h2>Proportion</h2><div><p>Use Red like punctuation. Paper and White lead, Navy carries the message, Red lands exactly where the eye should go.</p></div></div>
+  <div class="panel prop"><div class="pbar" id="pbar"></div><div class="plab" id="plab"></div></div>
+  <div class="row r3" id="contrast"></div>
+</section>
+
+<section class="chap glow" style="background-position:80% 0"><h2>Typography</h2><p>Stack Sans Notch to be remembered. Inter to be read. Geist Mono for the system voice.</p></section>
+
+<section class="sec" data-ch="type" id="typeface" data-t="Primary typeface">
+  <div class="head"><h2>Primary typeface</h2><div><p>Our display face — geometric, tightly spaced and confident, with notched details that echo the spark.</p></div></div>
+  <div class="tf">
+    <div class="panel aa">Aa</div>
+    <div class="panel tfi"><span class="mono" style="color:var(--red)">/ Primary typeface</span><h3>Stack Sans Notch</h3><p>Use it for headlines, statements, numbers and anything that should be remembered. Headlines track −3% to −5%, line height 92–110%.</p><div class="wts" id="wts"></div><p class="chars">ABCDEFGHIJKLMNOPQRSTUVWXYZ abcdefghijklmnopqrstuvwxyz 0123456789 !?&amp;@#%(—)/→</p></div>
+  </div>
+</section>
+
+<section class="sec" data-ch="type" id="supporting" data-t="Supporting typefaces">
+  <div class="head"><h2>Supporting typefaces</h2><div><p>Inter does the heavy lifting — body copy, UI and long reads. Geist Mono is the system voice — labels, metadata, captions and the “/ section” markers.</p></div></div>
+  <div class="row r2" style="margin-top:0">
+    <div class="panel sup"><span class="big" style="font-family:Inter,sans-serif">Aa</span><h3 style="font-family:Inter,sans-serif">Inter</h3><p>Regular · Medium · Semi Bold — body, UI and long-form.</p><p class="smp" style="font-family:Inter,sans-serif">One team designs your product and ships the front end.</p></div>
+    <div class="panel sup"><span class="big" style="font-family:'Geist Mono',monospace">Aa</span><h3 style="font-family:'Geist Mono',monospace;font-weight:400">Geist Mono</h3><p>Regular — labels, metadata and captions.</p><p class="smp" style="font-family:'Geist Mono',monospace;font-size:14px;letter-spacing:.04em">/ SELECTED WORK<br>/ CASE STUDY 04<br>V1.0 — 2026</p></div>
+  </div>
+</section>
+
+<section class="sec" data-ch="type" id="hierarchy" data-t="Hierarchy">
+  <div class="head"><h2>Hierarchy</h2><div><p>Five levels cover everything we ship. Contrast comes from size, not weight.</p></div></div>
+  <div class="panel hier" id="hier"></div>
+  <div class="row r3" id="rules"></div>
+</section>
+
+<section class="chap glow" style="background-position:50% 100%"><h2>Graphics</h2><p>A pattern built from the mark, a spark from its negative space, and a calm 12-column grid.</p></section>
+
+<section class="sec" data-ch="graphics" id="pattern" data-t="Pattern & motif">
+  <div class="head"><h2>Pattern &amp; motif</h2><div><p>The symbol repeats into a modular pattern for backgrounds, packaging and motion. The four-point spark — lifted from its negative space — works as a bullet, a cursor or a highlight.</p></div></div>
+  <div class="panel pat" id="patPanel"><div class="seg" id="patTabs"><button data-v="paper" aria-pressed="true">Paper</button><button data-v="red" aria-pressed="false">Red</button><button data-v="white" aria-pressed="false">White</button></div><svg id="patSvg" aria-label="Pattern made from the symbol"></svg></div>
+  <div class="row r3">
+    <div class="panel use2"><ul id="spkList"></ul><span class="mono">Spark as bullet</span></div>
+    <div class="panel use2"><p class="hl" id="spkHl"></p><span class="mono">Spark as highlight</span></div>
+    <div class="panel use2"><p class="hl">Ship the simpler flow<span class="cur" id="spkCur"></span></p><span class="mono">Spark as cursor</span></div>
+  </div>
+</section>
+
+<section class="sec" data-ch="graphics" id="layout" data-t="Grid & the slash">
+  <div class="head"><h2>Grid &amp; the slash</h2><div><p>A 12-column grid, 80 px margins and hairline rules keep things calm. A forward slash marks every section label — the quiet signature of our system voice.</p></div></div>
+  <div class="panel grid12"><div class="gov" id="gov"></div><div class="seg gtog" id="gridTog"><button data-v="on" aria-pressed="true">Grid on</button><button data-v="off" aria-pressed="false">Off</button></div>
+    <span class="lbl" style="position:relative">/ Selected work</span><h3>Products we’ve designed, built and shipped.</h3><div class="svc" id="svc"></div></div>
+  <div class="specs"><span>12 col · 73 px · 12 px gutter</span><span>80 px outer margins</span><span>Hairline rules at 15% Navy</span><span>“/ label” in Geist Mono above every heading</span><span>Generous whitespace — let one idea lead</span></div>
+</section>
+
+<section class="chap glow" style="background-position:0 30%"><h2>Social media</h2><p>One big idea per post. Type does the work; the spark and a single Red accent sign it off.</p></section>
+
+<style>
+.chn{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.chn a{background:var(--panel);border-radius:18px;padding:22px;display:flex;flex-direction:column;gap:14px;text-decoration:none;color:var(--text);min-height:190px;border:1px solid transparent;transition:border-color .2s,transform .2s}
+.chn a:hover{border-color:color-mix(in srgb,var(--red) 40%,transparent);transform:translateY(-2px)}
+.chn .tp{display:flex;justify-content:space-between;align-items:center}
+.chn .go2{font:11px "Geist Mono",monospace;color:var(--muted)}.chn a:hover .go2{color:var(--red)}
+.chn b{font:400 24px/1.1 "Stack Sans Notch",Geist,sans-serif;letter-spacing:-.02em;margin-top:auto}
+.chn span.h{font:12px "Geist Mono",monospace;color:var(--muted)}
+.chn em{font-style:normal;font-size:13.5px;color:var(--red)}
+@media(max-width:800px){.chn{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:480px){.chn{grid-template-columns:1fr}}
+.igrid{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:8px}
+.igrid a{position:relative;border-radius:14px;overflow:hidden;aspect-ratio:3/4;display:block;background:var(--card)}
+.igrid img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .4s}
+.igrid a:hover img{transform:scale(1.04)}
+.igrid .ov{position:absolute;inset:auto 0 0 0;padding:28px 12px 10px;background:linear-gradient(transparent,rgba(0,0,0,.72));color:#fff;font-size:12.5px;line-height:1.3;opacity:0;transition:opacity .25s}
+.igrid a:hover .ov,.igrid a:focus-visible .ov{opacity:1}
+.igrid .ov small{display:block;font:10.5px "Geist Mono",monospace;opacity:.8;margin-top:3px}
+.igrid .bd{position:absolute;right:8px;top:8px;background:rgba(0,0,0,.55);color:#fff;font:10px "Geist Mono",monospace;padding:3px 7px;border-radius:999px}
+@media(max-width:1000px){.igrid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:480px){.igrid{grid-template-columns:repeat(2,minmax(0,1fr))}.igrid .ov{opacity:1}}
+.feedhd{display:flex;justify-content:space-between;align-items:center;margin:18px 6px 10px;gap:12px}
+.feedhd b{font-weight:500;font-size:14px}.feedhd a{font:12px "Geist Mono",monospace;color:var(--red);text-decoration:none}
+.lip{display:flex;flex-direction:column;text-decoration:none;color:var(--text);overflow:hidden}
+.lip .hd{display:flex;gap:10px;align-items:center;padding:16px 16px 10px}
+.lip .av{width:36px;height:36px}
+.lip .hd b{font-size:13.5px;display:block}.lip .hd span{font-size:12px;color:var(--muted)}
+.lip p{margin:0;padding:0 16px 14px;font-size:14px;line-height:1.5}
+.lip .big{padding:6px 16px 18px;font:400 22px/1.2 "Stack Sans Notch",Geist,sans-serif;letter-spacing:-.02em;flex:1}
+.lip img{width:100%;display:block;aspect-ratio:16/9;object-fit:cover}
+.lip .ft{margin-top:auto;border-top:1px solid var(--line);padding:12px 16px;font:12px "Geist Mono",monospace;color:var(--muted);display:flex;justify-content:space-between}
+.lip:hover .ft span:last-child{color:var(--red)}
+.pf{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:8px}
+.pf a{background:var(--panel);border-radius:16px;overflow:hidden;text-decoration:none;color:var(--text);display:flex;flex-direction:column}
+.pf .im{aspect-ratio:4/3;background:var(--card);overflow:hidden}
+.pf img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .4s}
+.pf a:hover img{transform:scale(1.04)}
+.pf .tx{padding:14px 16px 16px;display:grid;gap:6px}
+.pf .tx b{font-weight:500;font-size:14px;line-height:1.35}
+.pf .tx span{font:11px "Geist Mono",monospace;color:var(--red)}
+</style>
+
+<section class="sec" data-ch="social" id="channels" data-t="Channels">
+  <div class="head"><h2>Channels</h2><div><p>Where Designsuite.ai shows up. Same voice, same red, everywhere — follow along or send a client straight to the proof.</p></div></div>
+  <div class="chn" id="chn"></div>
+</section>
+
+<section class="sec" data-ch="social" id="from-feed" data-t="From the feed">
+  <div class="head"><h2>From the feed</h2><div><p>Recent posts from our Instagram and LinkedIn — the system out in the wild. Click any post to open it.</p></div></div>
+  <div class="feedhd" style="margin-top:0"><b>Instagram · @designsuite.ai</b><a href="https://www.instagram.com/designsuite.ai/" target="_blank" rel="noopener">View profile ↗</a></div>
+  <div class="igrid" id="igGrid"></div>
+  <div class="feedhd"><b>LinkedIn · Designsuite.ai</b><a href="https://www.linkedin.com/company/designsuite-ai/" target="_blank" rel="noopener">View page ↗</a></div>
+  <div class="row r3" id="liPosts" style="margin-top:0"></div>
+</section>
+
+<section class="sec" data-ch="social" id="feed" data-t="Post templates">
+  <div class="head"><h2>Post templates</h2><div><p>Start new posts from these. Three types cover most of what we publish: an insight, a case-study number and a build note. One idea, one accent, the symbol in the corner.</p></div></div>
+  <div class="row r3" id="posts" style="margin-top:0"></div>
+</section>
+
+<section class="sec" data-ch="social" id="stories" data-t="Stories & profiles">
+  <div class="head"><h2>Stories &amp; profiles</h2><div><p>Stories use the same type and colour. The profile gets the red disc and one cover line — never a busy collage.</p></div></div>
+  <div class="stories" id="storyRow"></div>
+</section>
+
+<section class="sec" data-ch="social" id="portfolio" data-t="Portfolio">
+  <div class="head"><h2>Portfolio</h2><div><p>Shots and case studies on Dribbble and Behance. Design, next to what shipped.</p></div></div>
+  <div class="pf" id="pf"></div>
+</section>
+
+<section class="sec" data-ch="social" id="formats" data-t="Formats">
+  <div class="head"><h2>Formats</h2><div><p>Design at these sizes and keep text in the safe area, so the app’s own buttons never crop it.</p></div></div>
+  <div class="panel scroll"><table class="fmt stack" id="fmt"></table></div>
+  <p class="mono" style="margin:12px 8px 4px">Sizes as of December 2026 (Hootsuite, Sprout Social). Platforms change them often — check before a big campaign.</p>
+</section>
+
+<section class="chap glow" style="background-position:100% 60%"><h2>AI guidelines</h2><p>How we use AI — fast, honest and always signed off by a person.</p></section>
+
+<section class="sec" data-ch="ai" id="ai-principles" data-t="Principles">
+  <div class="head"><h2>Principles</h2><div><p>AI speeds up how we work; people still make every call. These four rules cover every AI-assisted design, image, line of copy and line of code with our name on it.</p><span class="draft">✦ Draft — review with the team before publishing</span></div></div>
+  <div class="row r4" id="aiPrin" style="margin-top:0"></div>
+</section>
+
+<section class="sec" data-ch="ai" id="ai-imagery" data-t="AI imagery">
+  <div class="head"><h2>AI imagery</h2><div><p>Generated images should look like part of the system — abstract, product-led and on palette. Never a stock photo pretending to be real.</p></div></div>
+  <div class="row r2" style="margin-top:0">
+    <div class="panel dd"><h3><span style="color:#16A34A">✓</span> Do</h3><ul class="y"><li>Abstract forms, light and texture in Red, Navy, Paper and Peach</li><li>Product and interface renders that show real work</li><li>Crops with space left for one headline</li><li>Add our type and symbol afterwards, in design tools</li></ul></div>
+    <div class="panel dd"><h3><span style="color:var(--red)">✕</span> Don’t</h3><ul class="n"><li>Generated people shown as our team, clients or testimonials</li><li>AI-made versions or redraws of our logo or symbol</li><li>Text baked into the image — it comes out wrong</li><li>Glowing brains, robots and circuit-board clichés</li></ul></div>
+  </div>
+</section>
+
+<section class="sec" data-ch="ai" id="ai-prompts" data-t="Prompt kit">
+  <div class="head"><h2>Prompt kit</h2><div><p>Start every AI session with the brand block so outputs land closer to the system. Copy, paste, add your task.</p></div></div>
+  <div class="row r3" id="prompts" style="margin-top:0"></div>
+</section>
+
+<section class="sec" data-ch="ai" id="ai-check" data-t="Before you ship">
+  <div class="head"><h2>Before you ship</h2><div><p>Run this list on anything AI touched. Ticks reset when you reload.</p></div></div>
+  <div class="panel chk" id="chk"></div>
+  <div class="chkfoot"><span class="mono" id="chkCount"></span><button class="cbtn" id="chkReset">Reset</button></div>
+</section>
+
+<section class="chap glow" style="background-position:60% 20%"><h2>Downloads</h2><p>Every logo, colour and type token in one place — ready to copy, download and ship.</p></section>
+
+<section class="sec" data-ch="downloads" id="assets" data-t="Assets">
+  <div class="head"><h2>Assets</h2><div><p>Copy or download any file. SVGs paste into Figma as editable vectors, PNGs come high-res on transparent backgrounds, and tokens drop straight into CSS or Tailwind.</p></div></div>
+  <div class="panel kitbar"><div><b>Full brand kit</b><small>Every logo as SVG and PNG, plus colour, type and Tailwind tokens, in one ZIP.</small></div><button id="kitBtn"><svg viewBox="0 0 24 24"><path d="M12 4v11M7.5 10.5 12 15l4.5-4.5M5 19.5h14"/></svg><span>Download kit (.zip)</span></button></div>
+  <div class="panel dl" id="dl"></div>
+  <div class="panel close"><div id="closeMark"></div><h3>Let’s build something<br>that works.</h3><p>Questions about the brand? Book a call with the design team before you ship.</p></div>
+</section>
+
+<footer><span>Designsuite.ai © 2026 · Brand guidelines v1.0 · From Figma to production. One team.</span><a href="#top" style="color:var(--text);font-weight:500;text-decoration:none">Back to top ↑</a></footer>
+</main>
+</div>
+
+<div class="pager" aria-label="Section navigation"><button id="prev" aria-label="Previous section">←</button><i id="pgIcon"></i><span id="pgCh">Designsuite.ai</span><span>·</span><b id="pgName">Cover</b><span class="mono" id="pgNum"></span><button id="next" aria-label="Next section">→</button></div>
+<div class="toast" id="toast" role="status">✓&nbsp; SVG copied</div>
+
+<script>
+{
+/* ---------- logo geometry (exported from Figma: ds-logo / light) ---------- */
+const MARK='M90.0017 0C90.0017 23.5637 75.9367 35.6179 68.6912 38.4782C68.6912 40.0443 75.2426 43.3185 83.48 45.0555C85.5428 45.3914 87.4635 45.5784 89.9773 45.3914V89.9665C66.3027 89.9665 54.1917 75.9126 51.3178 68.6727C49.822 68.6727 46.7749 74.5889 44.9785 82.2447C44.6099 85.0626 44.4521 87.3949 44.6099 90.0017H0C9.95458e-07 66.438 14.065 54.3838 21.3105 51.5235C21.3105 49.9451 14.6554 46.6317 6.32664 44.9056C4.18453 44.4616 2.12656 44.3835 0 44.5749V0C23.6747 0 35.7857 14.0539 38.6595 21.2938C40.1631 21.2938 43.2338 15.3156 45.0264 7.60188C45.3918 4.66472 45.824 2.60676 45.3918 0H90.0017ZM45.6931 20.5868C43.3213 36.6613 33.0352 42.6958 19.7334 44.4038C36.0375 46.4642 42.3673 56.3511 44.2934 69.3143C46.6759 53.339 56.8957 47.3059 70.1189 45.5784C53.8835 43.4712 47.5956 33.5597 45.6931 20.5868Z';
+const W1=['M102.363 36.4696V2.2488H114.009C123.999 2.2488 131.065 9.09296 131.065 19.3592C131.065 28.8922 124.34 36.4696 114.009 36.4696H102.363ZM107.382 31.8254H113.717C121.075 31.8254 125.85 26.4478 125.85 19.3592C125.85 12.3195 121.075 6.89305 113.717 6.89305H107.382V31.8254Z','M143.278 36.9096C135.579 36.9096 130.559 31.2387 130.559 23.9057C130.559 16.4749 135.627 10.8529 143.229 10.8529C150.587 10.8529 155.217 16.6704 155.217 23.319V25.6167H135.481C136.115 30.4076 139.331 32.5098 143.278 32.5098C147.274 32.5098 149.856 30.0654 150.636 27.8655L154.388 29.8699C153.316 32.6564 149.905 36.9096 143.278 36.9096ZM135.627 21.5102H150.149C150.1 18.3815 147.469 15.1549 143.18 15.1549C139.477 15.1549 136.456 17.3548 135.627 21.5102Z','M165.447 36.9096C159.015 36.9096 155.701 33.1453 154.726 30.1143L158.82 28.0611C159.405 30.0654 161.695 32.5587 165.545 32.5587C168.858 32.5587 170.759 31.2387 170.759 29.381C170.759 27.9144 169.735 26.8389 167.591 26.3989L162.718 25.4701C158.82 24.6879 156.091 22.4391 156.091 18.3326C156.091 13.9817 160.038 10.8529 165.642 10.8529C171.879 10.8529 174.608 14.3727 175.485 17.0615L171.441 19.017C171.051 17.1593 169.053 15.1061 165.593 15.1061C162.621 15.1061 160.818 16.4749 160.818 18.2348C160.818 19.8481 161.987 20.728 163.79 21.0703L168.907 22.0969C173.39 22.9768 175.729 25.7634 175.729 29.2344C175.729 33.7808 171.685 36.9096 165.447 36.9096Z','M177.467 36.4696V11.2929H182.34V36.4696H177.467ZM176.347 3.56874C176.347 1.51549 177.857 0 179.904 0C181.951 0 183.461 1.51549 183.461 3.56874C183.461 5.57311 181.951 7.13749 179.904 7.13749C177.857 7.13749 176.347 5.57311 176.347 3.56874Z','M196.746 43.4604C201.522 43.4604 204.446 40.3806 204.446 36.4696V33.0964C202.935 35.1497 199.719 36.7629 196.113 36.7629C189.242 36.7629 183.93 31.4832 183.93 23.8568C183.93 15.7905 189.339 10.8529 196.113 10.8529C199.524 10.8529 202.837 12.4173 204.446 14.5683V11.2929H209.319V36.2252C209.319 42.6294 204.592 48.1047 196.746 48.1047C190.265 48.1047 186.464 44.1449 185.197 40.7228L189.339 38.5718C190.265 41.2117 192.897 43.4604 196.746 43.4604ZM188.852 23.8568C188.852 28.5011 191.873 32.2654 196.697 32.2654C201.522 32.2654 204.543 28.4522 204.543 23.8568C204.543 19.2125 201.522 15.3994 196.697 15.3994C191.873 15.3994 188.852 19.1637 188.852 23.8568Z','M212.717 36.4696V11.2929H217.59V14.4216C218.906 12.3195 221.391 10.8529 224.802 10.8529C230.357 10.8529 234.256 15.0083 234.256 20.4347V36.4696H229.383V21.608C229.383 17.6971 226.8 15.4483 223.486 15.4483C220.124 15.4483 217.59 17.8926 217.59 21.608V36.4696H212.717Z'];
+const W2=['M112.937 89.943C105.218 89.943 101.242 85.4259 100.072 81.7887L104.984 79.3248C105.686 81.73 108.434 84.7219 113.054 84.7219C117.03 84.7219 119.311 83.138 119.311 80.9087C119.311 79.1488 118.083 77.8582 115.51 77.3302L109.662 76.2156C104.984 75.277 101.71 72.5784 101.71 67.6506C101.71 62.4295 106.446 58.675 113.171 58.675C120.656 58.675 123.931 62.8988 124.983 66.1253L120.13 68.4719C119.662 66.2427 117.264 63.7788 113.112 63.7788C109.545 63.7788 107.382 65.4214 107.382 67.5333C107.382 69.4692 108.785 70.5251 110.949 70.9358L117.089 72.1678C122.469 73.2237 125.275 76.5676 125.275 80.7327C125.275 86.1885 120.422 89.943 112.937 89.943Z','M138.53 89.943C131.63 89.943 126.894 84.8979 126.894 78.3275V59.2029H132.741V77.0369C132.741 81.73 135.84 84.4286 139.758 84.4286C143.793 84.4286 146.892 81.4954 146.892 77.0369V59.2029H152.74V83.3726L154.845 89.415H148.588L147.419 86.2472C146.132 87.9484 143.15 89.943 138.53 89.943Z','M157.047 89.415V59.2029H162.895V89.415H157.047ZM155.702 49.934C155.702 47.4701 157.515 45.6515 159.971 45.6515C162.427 45.6515 164.24 47.4701 164.24 49.934C164.24 52.3392 162.427 54.2165 159.971 54.2165C157.515 54.2165 155.702 52.3392 155.702 49.934Z','M169.422 89.415V64.3654H164.042V59.2029H169.598V51.4006H175.27V59.2029H183.047V64.3654H175.27V83.9006H183.164V89.415H169.422Z','M198.215 89.943C188.976 89.943 182.953 83.138 182.953 74.3383C182.953 65.4214 189.034 58.675 198.157 58.675C206.987 58.675 212.542 65.656 212.542 73.6344V76.3916H188.859C189.619 82.1407 193.479 84.6632 198.215 84.6632C203.01 84.6632 206.109 81.73 207.045 79.0901L211.548 81.4954C210.261 84.8392 206.168 89.943 198.215 89.943ZM189.034 71.4638H206.46C206.402 67.7093 203.244 63.8374 198.098 63.8374C193.654 63.8374 190.029 66.4773 189.034 71.4638Z','M217.099 89.943C214.702 89.943 212.831 88.0658 212.831 85.6605C212.831 83.2553 214.702 81.378 217.099 81.378C219.497 81.378 221.368 83.2553 221.368 85.6605C221.368 88.0658 219.497 89.943 217.099 89.943Z','M232.589 90.0017C226.566 90.0017 222.18 86.1298 222.18 80.6154C222.18 75.3356 225.864 71.5224 232.647 71.0531L241.535 70.4665V70.1145C241.535 67.2399 238.904 63.9548 234.109 63.9548C229.489 63.9548 227.326 66.9466 226.566 69.1759L221.946 66.8293C223.291 63.0748 227.033 58.675 234.167 58.675C242.705 58.675 247.325 64.6001 247.325 70.3492V89.415H241.535V85.9538C239.957 88.3591 236.448 90.0017 232.589 90.0017ZM228.027 80.4981C228.027 83.1966 230.25 84.8392 233.173 84.8392C238.495 84.8392 241.652 81.202 241.652 77.2715V75.3943L233.056 75.9809C230.191 76.1569 228.027 77.6235 228.027 80.4981Z','M251.283 89.415V59.2029H257.13V89.415H251.283ZM249.938 49.934C249.938 47.4701 251.75 45.6515 254.206 45.6515C256.662 45.6515 258.475 47.4701 258.475 49.934C258.475 52.3392 256.662 54.2165 254.206 54.2165C251.75 54.2165 249.938 52.3392 249.938 49.934Z'];
+const BOX={lockup:'0 0 259 90',symbol:'0 0 90 90',wordmark:'100 0 159 90'};
+const HEX={light:['#EF4444','#000A33','#EF4444'],dark:['#EF4444','#FFFFFF','#EF4444'],white:['#FFFFFF','#FFFFFF','#FFFFFF'],navy:['#000A33','#000A33','#000A33'],fixed:['#EF4444','#000A33','#EF4444']};
+const mk=d=>`<path class="m" fill-rule="evenodd" d="${d}"/>`;
+const wm=()=>W1.map(d=>`<path class="a" d="${d}"/>`).join('')+W2.map(d=>`<path class="b" d="${d}"/>`).join('');
+const parts=t=>(t!=='wordmark'?mk(MARK):'')+(t!=='symbol'?wm():'');
+const logo=(t='lockup',v='light',w,extra='')=>`<svg class="logo v-${v}" viewBox="${BOX[t]}" ${w?`width="${w}"`:'style="width:100%;height:auto;display:block"'} ${extra} aria-label="designsuite.ai ${t}">${parts(t)}</svg>`;
+const svgFile=(t,v)=>{const [m,a,b]=HEX[v]||HEX.light;return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="${BOX[t]}">`+parts(t).replace(/class="m"/g,`fill="${m}"`).replace(/class="a"/g,`fill="${a}"`).replace(/class="b"/g,`fill="${b}"`)+'</svg>'};
+const $=id=>document.getElementById(id);
+
+/* ---------- static logo placements ---------- */
+$('tileMark').innerHTML=logo('symbol','white',20);
+$('heroLogo').innerHTML=logo('lockup','light',104);
+
+/* ---------- hero: the mark's real skeleton ---------- */
+{const S=400,k=S/90,h=S/2,X=v=>(v*k).toFixed(1);
+// geometry measured from the logo path: each petal's outer edge is a quarter arc of a circle
+// (r = 45 of 90 = 18u) centred on an edge midpoint; the four arcs meet notches and an inner four-point star.
+const centres=[[45,0],[90,45],[45,90],[0,45]];
+const nodes=[[0,0],[90,0],[90,90],[0,90],[38.66,21.29],[68.69,38.48],[51.32,68.67],[21.31,51.52],[45.39,0],[89.98,45.39],[44.61,90],[0,44.57],[45.69,20.59],[70.12,45.58],[44.29,69.31],[19.73,44.40]];
+$('heroMark').innerHTML=`<svg viewBox="-40 -40 480 480"><defs><clipPath id="hgc"><rect x="-30" y="-30" width="${S+60}" height="${S+60}"/></clipPath></defs>
+<g clip-path="url(#hgc)">
+<rect class="gd" pathLength="1" x="0" y="0" width="${S}" height="${S}"/>
+<line class="gd" pathLength="1" x1="-30" y1="${h}" x2="${S+30}" y2="${h}"/><line class="gd" pathLength="1" x1="${h}" y1="-30" x2="${h}" y2="${S+30}"/>
+<line class="gd" pathLength="1" x1="0" y1="0" x2="${S}" y2="${S}"/><line class="gd" pathLength="1" x1="${S}" y1="0" x2="0" y2="${S}"/>
+${centres.map(([x,y])=>`<circle class="gc" cx="${X(x)}" cy="${X(y)}" r="${X(45)}"/>`).join('')}</g>
+${centres.map(([x,y])=>`<path class="ctr" d="M${X(x)-5} ${X(y)}h10M${X(x)} ${X(y)-5}v10"/>`).join('')}
+<path class="fm" transform="scale(${k})" d="${MARK}" fill-rule="evenodd"/>
+<path class="ol" pathLength="1" transform="scale(${k})" d="${MARK}"/>
+${nodes.map(([x,y],i)=>`<rect class="nd" style="animation-delay:${(1.4+i*.06).toFixed(2)}s" x="${X(x)-3}" y="${X(y)-3}" width="6" height="6"/>`).join('')}
+<text x="0" y="-14">36 × 36u</text><text x="${S}" y="${S+24}" text-anchor="end">4 arcs · r 18u · centred on edge midpoints</text></svg>`;
+const CH=[['Introduction','#about','intro'],['Logo','#construction','logo'],['Colour','#primary-colours','colour'],['Typography','#typeface','type'],['Graphics','#pattern','graphics'],['Social media','#feed','social'],['AI guidelines','#ai-principles','ai'],['Downloads','#assets','downloads']];
+}
+$('avMark').innerHTML=logo('symbol','white',20);
+$('favTab').insertAdjacentHTML('afterbegin',logo('symbol','fixed',16));
+$('apps').innerHTML=Array.from({length:8},(_,i)=>i===5?`<i class="on">${logo('symbol','white',30)}</i>`:'<i></i>').join('');
+
+/* ---------- introduction ---------- */
+{const ic=d=>`<svg viewBox="0 0 24 24" aria-hidden="true">${d}</svg>`;
+const PIL=[['Design','UX research, flows and high-fidelity UI in Figma, with spec-level detail. Graphics and print too.','<path d="M12 3 5 10l3 9h8l3-9z"/><path d="M12 3v9"/><circle cx="12" cy="13" r="1.4"/>'],
+ ['Build','Design tokens and components mirrored 1:1 in code. Front-end and mobile, built on our own system.','<path d="m8 7-5 5 5 5M16 7l5 5-5 5M13.5 5l-3 14"/>'],
+ ['Ship','QA against the design, testing and deployment. MVP clean-up and agentic SaaS conversion.','<path d="M6 18 18 6M9 6h9v9"/>'],
+ ['AI-accelerated','Claude MCP + Figma speed up every stage — without trading away the craft.','<path d="M12 3c.6 4.5 3.5 7.4 8 8-4.5.6-7.4 3.5-8 8-.6-4.5-3.5-7.4-8-8 4.5-.6 7.4-3.5 8-8z"/>']];
+$('pillars').innerHTML=PIL.map(([t,d,i],k)=>`<div class="panel pill"><div class="top"><span class="ibox">${ic(i)}</span><span class="mono">0${k+1}</span></div><h3>${t}</h3><p>${d}</p></div>`).join('');
+const TONE=[['Clear','Say the useful thing first. Short sentences, plain words, no buzzwords.','Here’s what’s slowing sign-ups.','Leveraging synergies to unlock value.'],
+ ['Confident','Back it with evidence and own the call.','Ship the simpler flow.','Maybe we could possibly try…'],
+ ['Crafted','Every word earns its place — the same care we give pixels.','Pixel-perfect design. Production-ready code.','We do all kinds of design stuff!'],
+ ['Curious','Ask before we answer. Stay open to the better idea.','What does success look like for you?','Trust us, we know best.']];
+$('tones').innerHTML=TONE.map(([t,d,y,n])=>`<div class="panel tone"><h3>${t}</h3><p>${d}</p><div class="ex"><div class="yes"><span class="mono"><b>✓</b> We say</span><q>${y}</q></div><div class="no"><span class="mono"><b>✕</b> We don’t say</span><q>${n}</q></div></div></div>`).join('');
+$('tagMark').innerHTML=logo('symbol','white',40);}
+
+/* ---------- copy / download helpers ---------- */
+const ICO2={copy:'<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="8.5" y="8.5" width="11.5" height="11.5" rx="2"/><path d="M15.5 8.5V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v7.5a2 2 0 0 0 2 2h2.5"/></svg>',dl:'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7.5 10.5 12 15l4.5-4.5M5 19.5h14"/></svg>'};
+const VNAME={light:'red-ink',fixed:'red-ink',dark:'red-white',white:'white',navy:'ink'};
+const PNGW={lockup:2400,wordmark:1800,symbol:1200};
+const fname=(t,v,ext)=>`designsuite-${t}-${VNAME[v]||v}.${ext}`;
+async function pngBlob(t,v){const [,,vw,vh]=BOX[t].split(' ').map(Number),w=PNGW[t],h=Math.round(w*vh/vw);
+ const img=new Image();img.src='data:image/svg+xml;charset=utf-8,'+encodeURIComponent(svgFile(t,v).replace('<svg ',`<svg width="${w}" height="${h}" `));await img.decode();
+ const c=document.createElement('canvas');c.width=w;c.height=h;c.getContext('2d').drawImage(img,0,0,w,h);return new Promise(r=>c.toBlob(r,'image/png'))}
+let DLS=null;
+const nativeDL={save:async({filename,data})=>{const blob=data instanceof Blob?data:new Blob([data]);const u=URL.createObjectURL(blob);const l=document.createElement('a');l.href=u;l.download=filename;document.body.appendChild(l);l.click();l.remove();setTimeout(()=>URL.revokeObjectURL(u),4000);return {status:'saved'}}};
+const inClaude=()=>!!(self.claude&&self.claude.use)||/claude\.ai|claudeusercontent|anthropic/.test(location.hostname+document.referrer);
+const hookDL=()=>{const u=self.claude&&self.claude.use;if(!u)return false;self.claude.use('downloads').then(d=>{DLS=d;document.documentElement.classList.toggle('no-dl',!d)},()=>{});return true};
+if(!hookDL())addEventListener('load',()=>{if(!hookDL()&&!inClaude()){DLS=nativeDL;document.documentElement.classList.remove('no-dl')}},{once:true});
+async function saveFile(name,data){if(!DLS){toast('Downloads aren’t available here — use Copy');return}
+ try{await DLS.save({filename:name,data});toast('✓  '+name)}catch(e){const c=e&&e.code;if(c==='declined')return;toast(c==='rate_limited'?'One moment — then try again':c==='host_unavailable'?'Open this page in a browser to download':'Couldn’t download that file')}}
+async function act(a,t,v){
+ if(a==='csvg')return copy(t,v);
+ if(a==='cpng'){try{await navigator.clipboard.write([new ClipboardItem({'image/png':pngBlob(t,v)})]);toast('✓  PNG copied')}catch(e){toast('PNG copy blocked — use Download PNG')}return}
+ if(a==='dsvg')return saveFile(fname(t,v,'svg'),svgFile(t,v));
+ if(a==='dpng')return saveFile(fname(t,v,'png'),await pngBlob(t,v));}
+const BAR=[['csvg','copy','Copy SVG'],['cpng','copy','Copy PNG'],['dsvg','dl','Download SVG'],['dpng','dl','Download PNG']];
+document.querySelectorAll('.act').forEach(x=>x.innerHTML=BAR.map(([a,i,l])=>`<button data-a="${a}" title="${l}">${ICO2[i]}<span>${x.classList.contains('inline')?l.replace('Download ',''):l}</span></button>`).join(''));
+document.addEventListener('click',e=>{const b=e.target.closest('.act button,.mini[data-t] button');if(!b)return;const h=b.closest('[data-t]');act(b.dataset.a,h.dataset.t,h.dataset.v)});
+// full kit zip
+$('kitBtn').addEventListener('click',async()=>{const btn=$('kitBtn'),lab=btn.querySelector('span');if(!DLS){toast('Downloads aren’t available here');return}
+ btn.disabled=true;lab.textContent='Packing…';
+ try{if(!self.JSZip)await new Promise((ok,no)=>{const sc=document.createElement('script');sc.src='https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js';sc.onload=ok;sc.onerror=no;document.head.appendChild(sc)});
+  const z=new JSZip(),K=self.DSKIT;
+  for(const t of ['lockup','symbol','wordmark'])for(const v of ['light','dark','white','navy']){z.file(`logo/svg/${fname(t,v,'svg')}`,svgFile(t,v));z.file(`logo/png/${fname(t,v,'png')}`,await pngBlob(t,v))}
+  z.file('tokens/colours.css',K.css);z.file('tokens/colours.json',K.colJSON);z.file('tokens/type.css',K.typ);z.file('tokens/type.json',K.typJSON);z.file('tokens/tailwind.config.txt',K.tw);
+  z.file('README.txt','Designsuite.ai brand kit v1.0\n\nlogo/svg and logo/png: lockup, symbol and wordmark in four colourways (red-ink, red-white, white, ink).\nUse red-ink on light grounds, white on red or photos, ink when red would be too loud.\ntokens/: colours, type and a Tailwind theme snippet.\nFonts: Stack Sans Notch, Inter and Geist Mono are free on Google Fonts.\n');
+  await saveFile('designsuite-brand-kit.zip',await z.generateAsync({type:'blob'}));
+ }catch(e){toast('Couldn’t build the kit')}finally{btn.disabled=false;lab.textContent='Download kit (.zip)'}});
+/* ---------- real channels & posts ---------- */
+{const ic=d=>`<svg viewBox="0 0 24 24" aria-hidden="true">${d}</svg>`;
+const CHN=[['LinkedIn','Designsuite.ai','1,089 followers','https://www.linkedin.com/company/designsuite-ai/','<rect x="3.5" y="7" width="17" height="12.5" rx="2"/><path d="M9 7V5.5A1.5 1.5 0 0 1 10.5 4h3A1.5 1.5 0 0 1 15 5.5V7M3.5 12.5h17"/>'],
+ ['Instagram','@designsuite.ai','Reels, culture and moments','https://www.instagram.com/designsuite.ai/','<path d="M4 8.5A2.5 2.5 0 0 1 6.5 6h2l1.5-2h4L15.5 6h2A2.5 2.5 0 0 1 20 8.5v9a2.5 2.5 0 0 1-2.5 2.5h-11A2.5 2.5 0 0 1 4 17.5z"/><circle cx="12" cy="13" r="3.5"/>'],
+ ['Upwork','Designsuite.ai agency','Hire the team on Upwork','https://www.upwork.com/agencies/designsuite/','<circle cx="9" cy="8.5" r="3"/><circle cx="16.5" cy="9.5" r="2.5"/><path d="M3.5 19c.6-3 2.8-4.8 5.5-4.8s4.9 1.8 5.5 4.8M14.5 14.4c.6-.2 1.3-.4 2-.4 2.3 0 4 1.6 4.5 4"/>'],
+ ['Clutch','designsuiteai','5.0 rating · 5 verified reviews','https://clutch.co/profile/designsuiteai','<path d="m12 3.8 2.5 5.1 5.6.8-4 3.9.9 5.6-5-2.6-5 2.6.9-5.6-4-3.9 5.6-.8z"/>'],
+ ['Dribbble','designsuite-ai','UI shots and product work','https://dribbble.com/designsuite-ai','<circle cx="12" cy="12" r="8.5"/><path d="M5 7.5c4 1.5 9.5 1.5 13.5-.5M3.6 13c5-1.5 10.5 0 14 6M9 4c3 3.5 5 9 5.5 16"/>'],
+ ['Behance','designsuiteai','Brand identity and case studies','https://www.behance.net/designsuiteai','<rect x="3.5" y="5" width="17" height="14" rx="2"/><path d="M3.5 15l4.5-4 4 3.5 3-2.5 5.5 4.5"/><circle cx="15.5" cy="9" r="1.4"/>']];
+$('chn').innerHTML=CHN.map(([n,h,st,u,i])=>`<a href="${u}" target="_blank" rel="noopener"><div class="tp"><span class="ibox">${ic(i)}</span><span class="go2">Visit ↗</span></div><b>${n}</b><span class="h">${h}</span><em>${st}</em></a>`).join('');
+const IG=[['ig1','https://www.instagram.com/reel/DhD6yZsBCVH/','Dec 17, 2026','Book a quick consultation.','Reel'],['ig2','https://www.instagram.com/reel/Dg40UszhIN2/','Dec 13, 2026','5 things we check before a redesign.','Reel'],['ig3','https://www.instagram.com/p/Dfe3V48AsvT/','Nov 8, 2026','Happy Diwali','Post'],['ig4','https://www.instagram.com/p/DfJZYCKA6E7/','Oct 30, 2026','Happy Halloween','Post'],['ig5','https://www.instagram.com/p/DekPMNFkxMi/','Oct 16, 2026','At Figma Config India 2026','Post'],['ig6','https://www.instagram.com/p/Dcfefx0g_QB/','Aug 25, 2026','Happy Onam','Post']];
+$('igGrid').innerHTML=IG.map(([f,u,d,t,k])=>`<a href="${u}" target="_blank" rel="noopener" aria-label="${t} — Instagram ${k.toLowerCase()}, ${d}"><img src="social/${f}.jpg" alt="${t}" loading="lazy"><span class="bd">${k}</span><span class="ov">${t}<small>${d}</small></span></a>`).join('');
+const av=`<span class="av">${logo('symbol','white',18)}</span>`;
+const LI=[['https://www.linkedin.com/posts/designsuite-ai_activity-7539055245142765569-IXi1','Bibin Little · Dec 2026',null,'Planning to redesign your SaaS product? Don’t start with the UI. Start with the problem.','A modern-looking interface doesn’t automatically make a better product.'],
+ ['https://www.linkedin.com/posts/designsuite-ai_meta-muse-for-designers-the-agent-that-thinks-activity-7523308787219304448-CedT','Designsuite.ai · Nov 2026','li1','Meta Muse for designers: the agent that thinks before it creates.',null],
+ ['https://www.linkedin.com/posts/designsuite-ai_figma-config-2026-activity-7516935123515133954-DpSN','Designsuite.ai · Oct 2026',null,'We design with Figma. We build with AI. We’re ready for what’s next.','A memorable experience at Config 2026, Bengaluru.']];
+$('liPosts').innerHTML=LI.map(([u,m,img,big,sub])=>`<a class="panel lip" href="${u}" target="_blank" rel="noopener"><div class="hd">${av}<div><b>Designsuite.ai</b><span>${m}</span></div></div><div class="big">${big}</div>${sub?`<p>${sub}</p>`:''}${img?`<img src="social/${img}.jpg" alt="${big}" loading="lazy">`:''}<div class="ft"><span>LinkedIn</span><span>Read post ↗</span></div></a>`).join('');
+const PF=[['dr2','Oasis Imaging — healthcare website design','Dribbble','https://dribbble.com/shots/27508559-Oasis-Imaging-Healthcare-Website-Design'],['dr4','CenseIQ — admin dashboard for SaaS analytics and moderation','Dribbble','https://dribbble.com/shots/27460992-CenseIQ-Admin-Dashboard-SaaS-Analytics-Moderation-Platform'],['dr3','Oscar Link — affiliate portal, mobile UI/UX','Dribbble','https://dribbble.com/shots/27465655-Oscar-Link-Affiliate-Portal-Dashboard-Mobile-UI-UX-design'],['dr1','Logistics management — user roles and access control','Dribbble','https://dribbble.com/shots/27636255-Modern-Logistics-Management-System-User-Roles-Access-Control'],['be1','Primus — brand identity guidelines','Behance','https://www.behance.net/gallery/204850347/Brand-Identity-Guidelines-Branding']];
+$('pf').innerHTML=PF.map(([f,t,src,u])=>`<a href="${u}" target="_blank" rel="noopener"><div class="im"><img src="social/${f}.jpg" alt="${t}" loading="lazy"></div><div class="tx"><span>${src} ↗</span><b>${t}</b></div></a>`).join('');}
+
+/* ---------- colour, type, graphics, social, AI, downloads ---------- */
+{const cpy=async(t,m)=>{try{await navigator.clipboard.writeText(t);toast('✓  '+m)}catch(e){toast('Copy blocked by the browser')}};
+const lum=h=>{const n=parseInt(h.slice(1),16),r=n>>16&255,g=n>>8&255,b=n&255;return (0.299*r+0.587*g+0.114*b)/255};
+const fg=h=>lum(h)>.6?'#000A33':'#FFFFFF';
+const SPARK='M45.6931 20.5868C43.3213 36.6613 33.0352 42.6958 19.7334 44.4038C36.0375 46.4642 42.3673 56.3511 44.2934 69.3143C46.6759 53.339 56.8957 47.3059 70.1189 45.5784C53.8835 43.4712 47.5956 33.5597 45.6931 20.5868Z';
+const spark=(c='currentColor')=>`<svg class="spk" viewBox="19 20 52 50" aria-hidden="true"><path d="${SPARK}" fill="${c}"/></svg>`;
+document.addEventListener('click',e=>{const b=e.target.closest('[data-hex]');if(b)cpy(b.dataset.hex,b.dataset.hex+' copied')});
+// primary colours
+const PRIM=[['Spark Red','#EF4444','Signal · CTAs · Mark','239 · 68 · 68','0 · 72 · 72 · 6'],['Midnight Navy','#000A33','Headlines · Text · Dark UI','0 · 10 · 51','100 · 80 · 0 · 80'],['Studio Paper','#F0EDEB','Backgrounds · Surfaces','240 · 237 · 235','0 · 1 · 2 · 6'],['Ink','#090909','Body text · Dark mode','9 · 9 · 9','0 · 0 · 0 · 96']];
+$('prim').innerHTML=PRIM.map(([n,h,r,rgb,cmyk])=>`<div class="panel swc"><div class="blk" data-hex="${h}" role="button" tabindex="0" style="background:${h};color:${fg(h)};${h==='#F0EDEB'?'box-shadow:inset 0 0 0 1px var(--line)':''}"><span>${r}</span><b>${n}</b></div><dl><dt>HEX</dt><dd>${h}</dd><dt>RGB</dt><dd>${rgb}</dd><dt>CMYK</dt><dd>${cmyk}</dd></dl></div>`).join('');
+// tints
+const TINT=[['Red',['#FDECEC','#FBD0D0','#F7A2A2','#F37373','#EF4444','#BF3636','#8F2929'],4],['Navy',['#EBEBEF','#CCCED6','#999DAD','#59607A','#000A33','#000722','#00041A'],4],['Neutral',['#FFFFFF','#F0EDEB','#D9D5D1','#A8A4A0','#6B6B70','#3C3E44','#090909'],-1]];
+const STEPS=[50,100,200,300,500,700,900];
+$('tintRows').innerHTML=TINT.map(([n,c,b])=>`<div class="trow"><span>${n}</span><div class="tcells">${c.map((h,i)=>`<button class="${i===b?'base':''}" data-hex="${h}" style="background:${h};color:${fg(h)}" aria-label="Copy ${n} ${STEPS[i]} ${h}"><span>${n==='Neutral'?'Grey':n} ${STEPS[i]}</span><span>${h}</span></button>`).join('')}</div></div>`).join('');
+// proportion
+const PROP=[[60,'Paper / White','#F0EDEB'],[25,'Navy','#000A33'],[10,'Red','#EF4444'],[5,'Ink','#090909']];
+$('pbar').innerHTML=PROP.map(([p,n,c])=>`<div style="width:${p}%;background:${c};color:${fg(c)}">${p}%</div>`).join('');
+$('plab').innerHTML=PROP.map(([p,n])=>`<div style="width:${p}%"><b>${p}%</b>${n}</div>`).join('');
+const CON=[['#F0EDEB','#000A33','Navy on Paper','16.5 : 1 · AAA'],['#000A33','#FFFFFF','White on Navy','19.3 : 1 · AAA'],['#EF4444','#FFFFFF','White on Red','3.8 : 1 · large text & UI only']];
+$('contrast').innerHTML=CON.map(([b,f,n,r])=>`<div class="panel cr" style="background:${b};color:${f}"><span>${n}</span><p>Design that ships.</p><span>${r}</span></div>`).join('');
+// typeface weights
+$('wts').innerHTML=[[200,'ExtraLight'],[300,'Light'],[400,'Regular'],[500,'Medium'],[600,'SemiBold'],[700,'Bold']].map(([w,n])=>`<span style="font-weight:${w}">Ag<small>${n}</small></span>`).join('');
+// hierarchy
+const H=[['Design that ships.','Display','Stack Sans Notch Medium · 120 / 92% / −5%','font:500 clamp(48px,7vw,120px)/.92 \'Stack Sans Notch\',Geist,sans-serif;letter-spacing:-.05em'],
+ ['Products we’ve designed, built and shipped.','Heading 1','Stack Sans Notch Medium · 56 / 100% / −3%','font:500 clamp(30px,3.9vw,56px)/1 \'Stack Sans Notch\',Geist,sans-serif;letter-spacing:-.03em'],
+ ['Brand strategy & identity','Heading 2','Stack Sans Notch Regular · 36 / 110% / −1%','font:400 clamp(24px,2.5vw,36px)/1.1 \'Stack Sans Notch\',Geist,sans-serif;letter-spacing:-.01em'],
+ ['Tokens and components built once in Figma, shipped as production-ready front-end code.','Body','Inter Regular · 18 / 150% / 0%','font:400 18px/1.5 Inter,sans-serif;max-width:620px'],
+ ['/ 100+ clients · 20+ projects','Label','Geist Mono Regular · 14 / UPPER / +4%','font:400 14px \'Geist Mono\',monospace;text-transform:uppercase;letter-spacing:.04em;color:var(--red)']];
+$('hier').innerHTML=H.map(([t,n,s,st])=>`<div class="hrow"><div style="${st}">${t}</div><div class="spec"><b>${n}</b>${s}</div></div>`).join('');
+$('rules').innerHTML=[['Sentence case','Headlines read like sentences — never Title Case Every Word.'],['Left-aligned','Ragged right. Never justify, never centre long copy.'],['Two weights max','Per layout. Contrast comes from size, not boldness.']].map(([t,d])=>`<div class="panel rule"><h3>${t}</h3><p>${d}</p></div>`).join('');
+// pattern
+const PAT={paper:['#F0EDEB','#EF4444','#000A33'],red:['#EF4444','#FFFFFF','#FFFFFF'],white:['#FFFFFF','#EF4444','#EF4444']};
+const drawPat=k=>{const [bg,m,s]=PAT[k];$('patPanel').style.background=bg;
+ $('patSvg').innerHTML=`<defs><pattern id="pt" width="120" height="120" patternUnits="userSpaceOnUse"><path transform="translate(18 18) scale(.4)" d="${MARK}" fill-rule="evenodd" fill="${m}"/><path transform="translate(74 76) scale(.5) translate(-19 -20)" d="${SPARK}" fill="${s}" opacity=".85"/></pattern></defs><rect width="100%" height="100%" fill="url(#pt)"/>`;
+ $('patTabs').querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.v===k));};
+$('patTabs').addEventListener('click',e=>{const b=e.target.closest('button');if(b)drawPat(b.dataset.v)});drawPat('paper');
+$('spkList').innerHTML=['Design','Build','Ship'].map(t=>`<li>${spark()}${t}</li>`).join('');
+$('spkHl').innerHTML=`Production-ready <span style="color:var(--red)">code</span> ${spark()}`;
+$('spkCur').innerHTML=spark();
+// grid
+$('gov').innerHTML='<i></i>'.repeat(12);
+$('gridTog').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;$('gov').classList.toggle('off',b.dataset.v==='off');$('gridTog').querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b))});
+$('svc').innerHTML=['UX research','UI/UX design','Design systems','Front-end development'].map((t,i)=>`<div><span>+</span>${t}<small>0${i+1}</small></div>`).join('');
+// social posts
+const sym=(v,w)=>logo('symbol',v,w);
+$('posts').innerHTML=`
+<div class="post p1"><span class="mono">/ Insight</span><h4>What you approve in Figma is what users see.</h4><div class="ft"><span>designsuite.ai</span>${sym('fixed',28)}</div></div>
+<div class="post p2"><span class="mono">/ Case study — CenseIQ</span><div><div class="num">+40%</div><p style="margin:10px 0 0;font-size:14px;max-width:260px;opacity:.92">Your headline metric goes here — one number, one line of context.</p></div><div class="ft"><span>designsuite.ai</span>${sym('white',28)}</div></div>
+<div class="post p3"><span class="mono">/ Build notes</span><h4>What we learned shipping 10 AI features.</h4><div class="ft"><span style="display:flex;align-items:center;gap:6px">${spark('#EF4444')} Read the thread</span>${sym('fixed',28)}</div></div>`;
+$('storyRow').innerHTML=`
+<div class="story" style="background:#F0EDEB;color:#000A33"><div class="bar"><i></i><i></i><i></i></div><div><span class="mono" style="color:#EF4444">/ Insight</span><h4 style="margin-top:10px">Ship the simpler flow.</h4></div><span class="cta" style="background:#EF4444;color:#fff">Read more</span></div>
+<div class="story" style="background:#EF4444;color:#fff"><div class="bar"><i></i><i></i><i></i></div><div style="display:grid;gap:14px;justify-items:start">${sym('white',40)}<h4>Designed and shipped by the same hands.</h4></div><span class="cta" style="background:#fff;color:#EF4444">designsuite.ai</span></div>
+<div class="panel prof"><div class="cover glow"><p>From Figma to production.<br>One team.</p></div><div class="pav">${sym('white',34)}</div><b>designsuite.ai</b><span class="mono">@designsuite · Design-to-code shipping studio</span><p class="bio">One team designs your product and ships the front end. No handoff.</p></div>`;
+const FMT=[['Instagram','Feed post (portrait)','1080 × 1350','4:5 — keep text 120 px from the edges'],['Instagram','Story / Reel','1080 × 1920','Keep 250 px clear top and bottom'],['LinkedIn','Feed post','1080 × 1080','Square is the safest across feeds'],['LinkedIn','Profile cover','1584 × 396','Avatar covers the lower left — keep it clear'],['X','Post image','1280 × 720','16:9 — one line of type, max'],['X','Header','1500 × 500','Centre the message; corners crop on mobile']];
+$('fmt').innerHTML=`<thead><tr><th>Platform</th><th>Format</th><th>Size (px)</th><th>Note</th></tr></thead><tbody>${FMT.map(r=>`<tr>${r.map(c=>`<td>${c}</td>`).join('')}</tr>`).join('')}</tbody>`;
+// AI
+const ic=d=>`<svg viewBox="0 0 24 24" aria-hidden="true">${d}</svg>`;
+const AIP=[['Human-led','AI drafts, people decide. A designer or engineer reviews every output before it ships.','<circle cx="12" cy="8" r="3.5"/><path d="M5 20c.8-3.6 3.6-5.5 7-5.5s6.2 1.9 7 5.5"/>'],
+ ['Honest','No AI-made people, quotes, reviews or results presented as real. Ever.','<path d="M12 3 4.5 6v5.5c0 4.4 3.2 8.1 7.5 9.5 4.3-1.4 7.5-5.1 7.5-9.5V6z"/><path d="m9 12 2.2 2.2L15.5 10"/>'],
+ ['On-brand','Outputs get fixed to match our palette, type and voice — never the other way round.','<circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3"/>'],
+ ['Private','No client files, names or unreleased work in public AI tools without written sign-off.','<rect x="5" y="10.5" width="14" height="9.5" rx="2"/><path d="M8 10.5V8a4 4 0 0 1 8 0v2.5"/>']];
+$('aiPrin').innerHTML=AIP.map(([t,d,i],k)=>`<div class="panel aip"><div class="top" style="display:flex;justify-content:space-between;align-items:center"><span class="ibox">${ic(i)}</span><span class="mono" style="color:var(--red)">0${k+1}</span></div><h3>${t}</h3><p>${d}</p></div>`).join('');
+const BRAND=`Brand: Designsuite.ai — a design-to-code shipping studio. One team designs the product and ships the front end.
+Colours: Spark Red #EF4444 (accent only), Midnight Navy #000A33 (text), Studio Paper #F0EDEB and white (backgrounds).
+Type: Stack Sans Notch for headlines, Inter for body, Geist Mono for labels.
+Voice: clear, confident, crafted, curious. Short sentences, plain words, no buzzwords.`;
+const PK=[['Brand block',BRAND],['Image prompt','Abstract, editorial composition of soft light and geometric forms.\nPalette: warm Studio Paper #F0EDEB background, Spark Red #EF4444 accents, a touch of peach #FFC59E.\nCalm, minimal, lots of negative space on the left for a headline.\nNo people, no text, no logos, no robots or circuit boards.'],['Copy prompt',BRAND+`
+
+Task: write [what] for [who].
+Lead with the useful thing first. One idea per paragraph. Sentence case headlines. No exclamation marks.`]];
+$('prompts').innerHTML=PK.map(([t,p],i)=>`<div class="panel pk"><header><h3>${t}</h3><button class="cbtn" data-pk="${i}">Copy</button></header><pre>${p.replace(/&/g,'&amp;').replace(/</g,'&lt;')}</pre></div>`).join('');
+$('prompts').addEventListener('click',e=>{const b=e.target.closest('[data-pk]');if(b)cpy(PK[b.dataset.pk][1],PK[b.dataset.pk][0]+' copied')});
+const CHK=['A person reviewed every word, image and line of code','Facts, numbers and names are checked against a real source','No generated people, quotes or results are shown as real','Colours, type and voice match these guidelines','No client or confidential material went into a public tool','The logo and symbol are our original files, not AI redraws'];
+$('chk').innerHTML=CHK.map((t,i)=>`<label><input type="checkbox" id="chk${i}"><span>${t}</span></label>`).join('');
+const upd=()=>{const n=$('chk').querySelectorAll('input:checked').length;$('chkCount').textContent=n===CHK.length?'✓ Ready to ship':`${n} / ${CHK.length} checked`;$('chkCount').style.color=n===CHK.length?'#16A34A':''};
+$('chk').addEventListener('change',upd);$('chkReset').onclick=()=>{$('chk').querySelectorAll('input').forEach(x=>x.checked=false);upd()};upd();
+// downloads
+const css=`:root{
+  --ds-red:#EF4444; --ds-navy:#000A33; --ds-paper:#F0EDEB; --ds-ink:#090909; --ds-white:#FFFFFF;
+${TINT.slice(0,2).map(([n,c])=>c.map((h,i)=>`  --ds-${n.toLowerCase()}-${STEPS[i]}:${h};`).join('\n')).join('\n')}
+${TINT[2][1].map((h,i)=>`  --ds-grey-${STEPS[i]}:${h};`).join('\n')}
+}`;
+const typ=`:root{
+  --ds-font-display:"Stack Sans Notch", system-ui, sans-serif;
+  --ds-font-body:"Inter", system-ui, sans-serif;
+  --ds-font-mono:"Geist Mono", ui-monospace, monospace;
+}
+.ds-display{font:500 120px/.92 var(--ds-font-display);letter-spacing:-.05em}
+.ds-h1{font:500 56px/1 var(--ds-font-display);letter-spacing:-.03em}
+.ds-h2{font:400 36px/1.1 var(--ds-font-display);letter-spacing:-.01em}
+.ds-body{font:400 18px/1.5 var(--ds-font-body)}
+.ds-label{font:400 14px var(--ds-font-mono);text-transform:uppercase;letter-spacing:.04em}`;
+const tw=`// tailwind.config.js — theme.extend
+colors:{
+  ds:{ red:'#EF4444', navy:'#000A33', paper:'#F0EDEB', ink:'#090909' }
+},
+fontFamily:{
+  display:['"Stack Sans Notch"','sans-serif'], sans:['Inter','sans-serif'], mono:['"Geist Mono"','monospace']
+}`;
+const colJSON=JSON.stringify({color:Object.fromEntries([['red','#EF4444'],['navy','#000A33'],['paper','#F0EDEB'],['ink','#090909'],['white','#FFFFFF'],...TINT.flatMap(([n,c])=>c.map((h,i)=>[`${n==='Neutral'?'grey':n.toLowerCase()}-${STEPS[i]}`,h]))])},null,2);
+const typJSON=JSON.stringify({font:{display:'Stack Sans Notch',body:'Inter',mono:'Geist Mono'},type:{display:{family:'display',weight:500,size:120,lineHeight:.92,tracking:-.05},h1:{family:'display',weight:500,size:56,lineHeight:1,tracking:-.03},h2:{family:'display',weight:400,size:36,lineHeight:1.1,tracking:-.01},body:{family:'body',weight:400,size:18,lineHeight:1.5,tracking:0},label:{family:'mono',weight:400,size:14,transform:'uppercase',tracking:.04}}},null,2);
+const LOGOS=[['Primary lockup','Red + Ink','lockup','light',logo('lockup','fixed',38)],['Lockup — white','For red and dark grounds','lockup','white',`<span style="background:#EF4444;border-radius:6px;padding:4px;display:grid">${logo('lockup','white',30)}</span>`],['Lockup — ink','One-colour Navy','lockup','navy',logo('lockup','navy',38)],['Symbol','Red','symbol','light',logo('symbol','fixed',22)],['Wordmark','Red + Ink','wordmark','light',logo('wordmark','fixed',36)]];
+const TOK=[['Colour tokens','All primaries, tints and shades',()=>css,'designsuite-colours.json',()=>colJSON,`<span style="display:flex;gap:2px">${['#EF4444','#000A33','#F0EDEB'].map(c=>`<i style="width:8px;height:22px;border-radius:2px;background:${c}"></i>`).join('')}</span>`],['Type tokens','Families and the five levels',()=>typ,'designsuite-type.json',()=>typJSON,`<b style="font:400 18px 'Stack Sans Notch',sans-serif">Aa</b>`],['Tailwind theme','Colours and fonts',()=>tw,'designsuite-tailwind.txt',()=>tw,`<span class="mono" style="color:var(--red)">tw</span>`]];
+self.DSKIT={css,typ,tw,colJSON,typJSON};
+const mb=(a,ic2,l)=>`<button data-a="${a}">${ICO2[ic2]}${l}</button>`;
+$('dl').innerHTML=LOGOS.map(([n,d,t,v,pv])=>`<div class="dlr"><div class="pv">${pv}</div><div><b>${n}</b><small>${d} · SVG, PNG</small></div><span></span><div class="mini" data-t="${t}" data-v="${v}">${mb('csvg','copy','SVG')}${mb('cpng','copy','PNG')}${mb('dsvg','dl','SVG')}${mb('dpng','dl','PNG')}</div></div>`).join('')
+ +TOK.map(([n,d,,f],i)=>`<div class="dlr"><div class="pv">${TOK[i][5]}</div><div><b>${n}</b><small>${d} · ${['CSS, JSON','CSS, JSON','Tailwind snippet, TXT'][i]}</small></div><span></span><div class="mini" data-tok="${i}">${mb('ctok','copy','Copy')}${mb('dtok','dl',f.split('.').pop().toUpperCase())}</div></div>`).join('');
+$('dl').addEventListener('click',e=>{const b=e.target.closest('[data-tok] button');if(!b)return;const r=TOK[b.closest('[data-tok]').dataset.tok];if(b.dataset.a==='ctok')cpy(r[2](),r[0]+' copied');else saveFile(r[3],r[4]())});
+$('closeMark').innerHTML=logo('symbol','white',44);}
+
+/* ---------- sidebar collapse ---------- */
+{const root=document.documentElement,b=$('sbToggle');
+const set=m=>{root.classList.toggle('sb-mini',m);b.setAttribute('aria-expanded',!m);const l=m?'Expand sidebar':'Collapse sidebar';b.setAttribute('aria-label',l);b.title=l+'  [ ]';try{localStorage.setItem('ds-sb',m?'1':'0')}catch(e){}};
+try{if(localStorage.getItem('ds-sb')==='1')set(true)}catch(e){}
+b.onclick=()=>set(!root.classList.contains('sb-mini'));
+addEventListener('keydown',e=>{if(e.key==='['&&!/INPUT|TEXTAREA/.test(document.activeElement.tagName)&&!e.metaKey&&!e.ctrlKey){e.preventDefault();b.click()}});}
+
+/* ---------- sidebar ---------- */
+const SUBS=ch=>[...document.querySelectorAll(`.sec[data-ch=${ch}]`)].map(x=>[x.id,x.dataset.t]);
+const ic=d=>`<svg viewBox="0 0 24 24" aria-hidden="true">${d}</svg>`;
+const ICON={
+ Introduction:ic('<path d="M4 5.5C4 4.7 4.7 4 5.5 4H11v16H5.5c-.8 0-1.5-.7-1.5-1.5zM20 5.5c0-.8-.7-1.5-1.5-1.5H13v16h5.5c.8 0 1.5-.7 1.5-1.5z"/>'),
+ Logo:`<svg viewBox="-6 -6 102 102" aria-hidden="true"><path d="${MARK}" fill-rule="evenodd" style="stroke-width:7"/></svg>`,
+ Colour:ic('<path d="M12 3.5s6 6.3 6 10.5a6 6 0 0 1-12 0c0-4.2 6-10.5 6-10.5z"/><path d="M9.5 14.5a2.5 2.5 0 0 0 2.5 2.5"/>'),
+ Typography:ic('<path d="M5 7V5h14v2M12 5v14M9 19h6"/>'),
+ Graphics:ic('<circle cx="8" cy="8" r="3.5"/><rect x="13.5" y="13.5" width="6.5" height="6.5" rx="1"/><path d="M16.75 4 20 9.5h-6.5zM4 20l3.5-6 3.5 6z"/>'),
+ Product:ic('<rect x="3" y="4.5" width="18" height="15" rx="2"/><path d="M3 9h18M6 6.75h.01M8.5 6.75h.01"/>'),
+ Voice:ic('<path d="M5 5h14a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2h-8l-4 3v-3H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2z"/><path d="M8 10h8M8 13h5"/>'),
+ Applications:ic('<rect x="4" y="4" width="6.5" height="6.5" rx="1.5"/><rect x="13.5" y="4" width="6.5" height="6.5" rx="1.5"/><rect x="4" y="13.5" width="6.5" height="6.5" rx="1.5"/><rect x="13.5" y="13.5" width="6.5" height="6.5" rx="1.5"/>'),
+ Downloads:ic('<path d="M12 4v11M7.5 10.5 12 15l4.5-4.5M5 19.5h14"/>'),
+ 'Social media':ic('<circle cx="12" cy="12" r="3.5"/><path d="M15.5 12v1.5a2.5 2.5 0 0 0 5 0V12a8.5 8.5 0 1 0-3.3 6.7"/>'),
+ 'AI guidelines':ic('<path d="M10 3c.5 3.9 3.1 6.5 7 7-3.9.5-6.5 3.1-7 7-.5-3.9-3.1-6.5-7-7 3.9-.5 6.5-3.1 7-7z"/><path d="M18.5 14.5c.2 1.6 1.3 2.7 3 3-1.7.3-2.8 1.4-3 3-.2-1.6-1.3-2.7-3-3 1.7-.3 2.8-1.4 3-3z"/>')};
+const CHAP={Introduction:'intro',Logo:'logo',Colour:'colour',Typography:'type',Graphics:'graphics','Social media':'social','AI guidelines':'ai',Downloads:'downloads'};
+const FIRST=ch=>'#'+(document.querySelector(`.sec[data-ch=${ch}]`)||{id:'top'}).id;
+const TOP=Object.keys(CHAP).map(l=>[l,document.querySelectorAll(`.sec[data-ch=${CHAP[l]}]`).length,FIRST(CHAP[l])]);
+$('pgIcon').innerHTML=ICON.Logo;
+$('nav').innerHTML=TOP.map(([l,c,h],i)=>`<a class="top${l==='Introduction'?' on':''}" href="${h||'#top'}" data-n="${l}" title="${l}" data-ch="${CHAP[l]||''}"><i>${ICON[l]}</i>${l}<small>${c}</small></a>`+(CHAP[l]?`<div class="sub${l==='Introduction'?' open':''}" data-ch="${CHAP[l]}">${SUBS(CHAP[l]).map(([id,t])=>`<a href="#${id}" data-n="${t}">${t}</a>`).join('')}</div>`:'')).join('');
+$('q').addEventListener('input',e=>{const q=e.target.value.trim().toLowerCase();document.querySelectorAll('#nav a').forEach(a=>a.classList.toggle('hide',!!q&&!a.dataset.n.toLowerCase().includes(q)))});
+addEventListener('keydown',e=>{if(e.key==='/'&&document.activeElement.tagName!=='INPUT'){e.preventDefault();$('q').focus()}});
+
+/* theme */
+const setTheme=t=>{document.documentElement.dataset.theme=t;document.querySelectorAll('#theme button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.t===t));try{localStorage.setItem('ds-theme',t)}catch(e){}};
+try{const s=localStorage.getItem('ds-theme');if(s)setTheme(s)}catch(e){}
+$('theme').addEventListener('click',e=>{const b=e.target.closest('button');if(b)setTheme(b.dataset.t)});
+
+/* ---------- scrollspy, reveal, pager ---------- */
+let cur=-1;
+const secs=[...document.querySelectorAll('.sec')];
+const NAMES=Object.fromEntries(Object.entries(CHAP).map(([k,v])=>[v,k]));
+const spy=new IntersectionObserver(es=>{es.forEach(e=>{if(!e.isIntersecting)return;const i=secs.indexOf(e.target);cur=i;const x=secs[i],ch=x.dataset.ch,list=secs.filter(z=>z.dataset.ch===ch);
+ document.querySelectorAll('.sub a').forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+x.id));
+ document.querySelectorAll('.sub').forEach(u=>u.classList.toggle('open',u.dataset.ch===ch));
+ document.querySelectorAll('#nav a.top').forEach(a=>a.classList.toggle('on',a.dataset.ch===ch));
+ document.querySelectorAll('#toc a').forEach(a=>a.classList.toggle('on',a.dataset.ch===ch));
+ $('pgCh').textContent=NAMES[ch];$('pgName').textContent=x.dataset.t;$('pgNum').textContent=`${list.indexOf(x)+1} / ${list.length}`;})},{rootMargin:'-45% 0px -50% 0px'});
+const rev=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');rev.unobserve(e.target)}}),{threshold:.12});
+secs.forEach(s=>{spy.observe(s);rev.observe(s)});
+new IntersectionObserver(([e])=>{if(e.isIntersecting){cur=-1;$('pgCh').textContent='Designsuite.ai';$('pgName').textContent='Cover';$('pgNum').textContent='';}},{rootMargin:'-45% 0px -50% 0px'}).observe($('top'));
+const go=d=>{const i=Math.max(0,Math.min(secs.length-1,cur+d));secs[i].scrollIntoView({behavior:'smooth'})};
+$('prev').onclick=()=>cur<=0?$('top').scrollIntoView({behavior:'smooth'}):go(-1);$('next').onclick=()=>go(1);
+addEventListener('keydown',e=>{if(document.activeElement.tagName==='INPUT')return;if(e.key==='ArrowRight')go(1);if(e.key==='ArrowLeft')go(-1)});
+
+/* ---------- construction ---------- */
+{const S=264,cx=560,cy=328,ox=cx-S/2,oy=cy-S/2,k=S/90;let g='';
+for(let x=cx-288;x<=cx+288;x+=24)g+=`<line x1="${x}" y1="${cy-288}" x2="${x}" y2="${cy+288}"/>`;
+for(let y=cy-288;y<=cy+288;y+=24)g+=`<line x1="${cx-288}" y1="${y}" x2="${cx+288}" y2="${y}"/>`;
+const circ=[[cx,oy],[ox+S,cy],[cx,oy+S],[ox,cy]].map(([x,y])=>`<circle class="draw" pathLength="1" cx="${x}" cy="${y}" r="${S/2}"/>`).join('');
+const call=(x1,y1,x2,a,b)=>{const r=x2>x1,tx=r?x2+10:x2-10,an=r?'start':'end';return `<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y1}" stroke="currentColor" stroke-opacity=".7"/><circle cx="${x1}" cy="${y1}" r="3.5" fill="currentColor"/><text x="${tx}" y="${y1-4}" text-anchor="${an}">${a}</text><text class="s" x="${tx}" y="${y1+14}" text-anchor="${an}">${b}</text>`};
+$('consSvg').innerHTML=`<g class="lyr" data-l="grid" stroke="var(--line)">${g}</g>
+<g class="lyr off" data-l="clear"><rect x="${ox-S/4}" y="${oy-S/4}" width="${S*1.5}" height="${S*1.5}" fill="#EF4444" fill-opacity=".05" stroke="#EF4444" stroke-opacity=".5" stroke-dasharray="5 4" rx="4"/><text x="${cx}" y="${oy-S/8+4}" text-anchor="middle">x</text><text x="${ox-S/8}" y="${cy+4}" text-anchor="middle">x</text></g>
+<rect x="${ox-24}" y="${oy-24}" width="${S+48}" height="${S+48}" fill="#EF4444" fill-opacity=".05" stroke="#EF4444" stroke-opacity=".45" stroke-dasharray="4 4" rx="4"/>
+<path transform="translate(${ox} ${oy}) scale(${k})" d="${MARK}" fill-rule="evenodd" fill="#EF4444" fill-opacity=".1" stroke="#EF4444" stroke-width="${1.5/k}"/>
+<g class="lyr" data-l="geo" style="color:var(--text)"><g fill="none" stroke="currentColor" stroke-opacity=".35" stroke-dasharray="3 4">${circ}</g>
+<g stroke="currentColor" stroke-opacity=".45"><line class="draw" pathLength="1" x1="${cx-S-12}" y1="${cy}" x2="${cx+S+12}" y2="${cy}"/><line class="draw" pathLength="1" x1="${cx}" y1="${cy-S-12}" x2="${cx}" y2="${cy+S+12}"/></g>
+<circle cx="${cx}" cy="${cy}" r="3.5" fill="#EF4444"/>
+${call(ox+S*.9,oy+S*.1,cx+S+40,'petal  r = 18u','four, a quarter turn apart')}${call(cx+22,cy,cx+S+40,'centre  ✦','four-point star, kept empty')}${call(ox+S*.1,oy+S*.9,cx-S-40,'grid  1u = 12 px','mark sits on 36 × 36u')}</g>`;
+$('cons').querySelector('.chips').addEventListener('click',e=>{const b=e.target.closest('.chip');if(!b)return;const on=b.getAttribute('aria-pressed')!=='true';b.setAttribute('aria-pressed',on);$('consSvg').querySelector(`[data-l=${b.dataset.l}]`).classList.toggle('off',!on);
+ $('consCap').textContent=[...$('cons').querySelectorAll('.chip[aria-pressed=true]')].map(c=>c.textContent).join(' · ')||'Mark only';});}
+
+/* ---------- motion: whole symbol spins 360°, driven by scroll ---------- */
+const spinLogo=(deg,v='light',w)=>`<svg viewBox="-22 -22 317 134" style="overflow:visible" class="logo v-${v}" ${w?`width="${w}"`:''}><g class="spin" style="transform:rotate(${deg}deg)">${mk(MARK)}</g><g transform="translate(14 0)">${wm()}</g></svg>`;
+$('motionLogo').innerHTML=spinLogo(0,'white');
+const spinEl=$('motionLogo').querySelector('.spin');
+const KF=[0,45,150,255,360];
+$('kfs').innerHTML=KF.map((d,i)=>`<div class="panel kf">${spinLogo(d,'light',110)}<span class="cap mono"><b style="font-weight:400;color:var(--text)">${Math.round(d/360*2400)} ms</b>${d}°</span></div>`).join('');
+const kfEls=[...$('kfs').children];
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+let mp=0,target=0,replayT=null,raf;
+const scrollTarget=()=>{const r=$('stage').getBoundingClientRect(),vh=innerHeight;return Math.max(0,Math.min(1,(vh*.9-r.top)/(vh*.8)))};
+const ease=t=>t<.5?4*t*t*t:1-Math.pow(-2*t+2,3)/2;
+function render(){spinEl.style.transform=`rotate(${(mp*360).toFixed(2)}deg)`;
+ $('clock').textContent='00:0'+(mp*2.4).toFixed(2);$('prog').style.width=(mp*100)+'%';
+ const ang=mp*360;let k=0;KF.forEach((d,i)=>{if(Math.abs(d-ang)<Math.abs(KF[k]-ang))k=i});kfEls.forEach((e,i)=>e.classList.toggle('on',i===k));}
+function loop(t){
+ if(replayT!==null){const q=Math.min(1,(t-replayT)/2400);mp=ease(q);if(q>=1)replayT=null;}
+ else{target=scrollTarget();mp+=reduce?target-mp:(target-mp)*.07;if(Math.abs(target-mp)<.0005)mp=target;}
+ render();raf=requestAnimationFrame(loop);}
+const vis=new IntersectionObserver(([e])=>{cancelAnimationFrame(raf);if(e.isIntersecting)raf=requestAnimationFrame(loop)});vis.observe($('motion'));
+$('replay').onclick=()=>{replayT=performance.now();};
+render();
+
+/* ---------- copy SVG ---------- */
+const toast=m=>{const t=$('toast');t.textContent=m;t.classList.add('show');clearTimeout(toast.h);toast.h=setTimeout(()=>t.classList.remove('show'),1600)};
+async function copy(t,v){try{await navigator.clipboard.writeText(svgFile(t,v));toast('✓  SVG copied')}catch(e){toast('Copy blocked by the browser')}}
+let lockV='light';
+document.querySelectorAll('[data-copy]').forEach(el=>{const f=()=>copy(el.dataset.copy,el.id==='lockLogo'?lockV:'light');el.onclick=f;el.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();f()}}});
+const renderLock=()=>{$('lockLogo').innerHTML=logo('lockup',lockV==='light'?'light':lockV,380)};
+$('symLogo').innerHTML=logo('symbol','light',100);$('wmLogo').innerHTML=logo('wordmark','light',200);
+$('lockTabs').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const k=b.dataset.k;$('lockTabs').querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));
+ const p=$('lockPanel');p.classList.remove('dark','brand','glow');if(k)p.classList.add(k);lockV=k==='dark'?'dark':k?'white':'light';renderLock();$('actLock').dataset.v=lockV;});
+renderLock();
+
+/* ---------- playground ---------- */
+const BG=[['#FFFFFF','light'],['#F0EDEB','light'],['#FDE3E1','light'],['#FFC59E','navy'],['#EF4444','white'],['#000A33','dark'],['#0B0B0F','dark'],['glow','white'],['glow2','white']];
+const pg={bg:4,type:'lockup',col:'auto',size:64,img:null};
+$('swatches').innerHTML=BG.map(([c],i)=>`<button data-i="${i}" aria-label="Background ${c}" aria-pressed="${i===4}" style="background:${c==='glow'?'linear-gradient(128deg,#FF9C8E,#EF4444 45%,#140C38)':c==='glow2'?'linear-gradient(200deg,#FFC59E,#EF4444 50%,#000A33)':c}"></button>`).join('')+'<button aria-label="Upload image" onclick="document.getElementById(\'file\').click()" style="background:var(--card);color:var(--muted)">+</button>';
+const autoV=()=>pg.img?'white':BG[pg.bg][1];
+function renderPg(){const p=$('preview'),[c]=BG[pg.bg];const v=pg.col==='auto'?autoV():pg.col;
+ p.style.backgroundImage=pg.img?`url(${pg.img})`:c==='glow'?'linear-gradient(128deg,#FF9C8E,#EF4444 38%,#9C1B45 72%,#140C38)':c==='glow2'?'linear-gradient(200deg,#FFC59E,#EF4444 50%,#000A33)':'none';
+ p.style.backgroundColor=c.startsWith('glow')?'':c;p.classList.toggle('lightbg',!pg.img&&BG[pg.bg][1]!=='white'&&BG[pg.bg][1]!=='dark');
+ const w=(pg.type==='symbol'?180:pg.type==='wordmark'?460:560)*pg.size/100;$('pgLogo').innerHTML=logo(pg.type,v,Math.round(w));
+ $('pgCap').textContent=`${pg.col==='auto'?'Auto colour · ':''}${{light:'Red + Ink',dark:'Red + White',white:'Mono white',navy:'Mono ink'}[v]}`;$('sizeVal').textContent=pg.size+'%';pg.v=v;const ap=$('actPg');if(ap){ap.dataset.t=pg.type;ap.dataset.v=v}}
+const segs=(id,key)=>$(id).addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;pg[key]=b.dataset.v;$(id).querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));renderPg()});
+segs('pgType','type');segs('pgCol','col');
+$('swatches').addEventListener('click',e=>{const b=e.target.closest('button[data-i]');if(!b)return;pg.bg=+b.dataset.i;pg.img=null;$('swatches').querySelectorAll('button[data-i]').forEach(x=>x.setAttribute('aria-pressed',x===b));renderPg()});
+$('size').addEventListener('input',e=>{pg.size=+e.target.value;renderPg()});
+const useFile=f=>{if(!f||!f.type.startsWith('image/'))return;const r=new FileReader();r.onload=()=>{pg.img=r.result;renderPg()};r.readAsDataURL(f)};
+$('file').addEventListener('change',e=>useFile(e.target.files[0]));
+const dz=$('drop'),pv=$('preview');[dz,pv].forEach(el=>{el.addEventListener('dragover',e=>{e.preventDefault();dz.classList.add('over')});el.addEventListener('dragleave',()=>dz.classList.remove('over'));el.addEventListener('drop',e=>{e.preventDefault();dz.classList.remove('over');useFile(e.dataTransfer.files[0])})});
+renderPg();
+
+/* ---------- clearspace ---------- */
+{const lw=360,lh=lw*90/259,x0=(620-lw)/2,y0=(300-lh)/2,x=lh/2,k=lw/259;
+$('csSvg').innerHTML=`<rect x="${x0-x}" y="${y0-x}" width="${lw+2*x}" height="${lh+2*x}" rx="4" fill="#EF4444" fill-opacity=".07" stroke="#EF4444" stroke-opacity=".45" stroke-dasharray="5 4"/><rect x="${x0}" y="${y0}" width="${lw}" height="${lh}" fill="none" stroke="#EF4444" stroke-opacity=".45" stroke-dasharray="2 3"/>
+${[[x0-x,y0-x],[x0+lw,y0-x],[x0-x,y0+lh],[x0+lw,y0+lh]].map(([a,b])=>`<rect x="${a+x*.2}" y="${b+x*.2}" width="${x*.6}" height="${x*.6}" rx="3" fill="#EF4444" fill-opacity=".18"/>`).join('')}
+<g transform="translate(${x0} ${y0}) scale(${k})" class="logo v-light" style="--c-m:#EF4444">${parts('lockup')}</g>
+${[[x0+lw/2,y0-x/2],[x0-x/2,y0+lh/2]].map(([a,b])=>`<rect x="${a-11}" y="${b-10}" width="22" height="20" rx="6" fill="#EF4444"/><text x="${a}" y="${b+4}" text-anchor="middle" fill="#fff" style="font:11px 'Geist Mono',monospace">x</text>`).join('')}`;
+$('csSvg').classList.add('logo','v-light');}
+
+/* ---------- minimum size ---------- */
+$('minLock').insertAdjacentHTML('afterbegin',[[184,'hero'],[120,'web'],[88,'UI'],[64,'min']].map(([w,l])=>`<figure>${logo('lockup','light',w)}<figcaption class="mono${w===64?' lo':''}">${w} px · ${l}</figcaption></figure>`).join(''));
+$('minSym').insertAdjacentHTML('afterbegin',[64,40,24,16].map(s=>`<figure>${logo('symbol','light',s)}<figcaption class="mono${s===16?' lo':''}">${s} px${s===16?' · min':''}</figcaption></figure>`).join(''));
+
+/* ---------- logo colours ---------- */
+const COLS=[['#FFFFFF','fixed','Red + Ink on White'],['#000A33','dark','Red + White on Ink',1],['#EF4444','white','White on Red',1],['#F0EDEB','navy','Ink on Paper'],['#FDE3E1','fixed','Red + Ink on Blush'],['glow','white','White on Glow',1]];
+$('cols').innerHTML=COLS.map(([c,v,l,dk])=>`<div class="${dk?'dk':''} ${c==='glow'?'glow':''} copyable" style="${c==='glow'?'':'background:'+c}" data-v="${v}" role="button" tabindex="0" aria-label="Copy ${l} SVG"><div class="lg">${logo('lockup',v)}</div><span class="cap mono">${l}</span></div>`).join('');
+$('cols').addEventListener('click',e=>{const t=e.target.closest('[data-v]');if(t)copy('lockup',t.dataset.v)});
+
+/* ---------- misuse ---------- */
+const MIS=[["Don't stretch it",`<div style="transform:scale(1.35,.72)">${logo('lockup','fixed')}</div>`],
+["Don't rotate it",`<div style="transform:rotate(-14deg)">${logo('lockup','fixed')}</div>`],
+["Don't outline it",`<svg viewBox="0 0 259 90" style="width:100%;display:block" fill="none" stroke="var(--text)" stroke-width=".9">${parts('lockup')}</svg>`],
+["Don't recolour it",logo('lockup','recol')],
+["Don't rearrange it",`<div style="display:grid;justify-items:center;gap:8px">${logo('symbol','fixed',44)}${logo('wordmark','fixed',76)}</div>`],
+["Don't add effects",`<div style="filter:drop-shadow(4px 6px 4px rgba(0,0,0,.45)) blur(.5px)">${logo('lockup','fixed')}</div>`],
+["Don't lose contrast",`<div style="opacity:.35">${logo('lockup','white')}</div>`,'glow'],
+["Don't crowd it",`<div style="position:relative">${logo('lockup','fixed')}<b style="position:absolute;right:-26px;top:-8px;font-size:22px;color:var(--text)">NEW</b><i style="display:block;height:12px;background:var(--line);border-radius:4px;margin-top:2px"></i></div>`]];
+$('mis').innerHTML=MIS.map(([l,h,c])=>`<div class="panel mis ${c||''}"><div>${h}</div><span class="cap">${l}</span></div>`).join('');
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
