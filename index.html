@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en" class="no-dl">
+<html lang="en" class="no-dl" data-theme="light">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -164,16 +164,74 @@ main{display:flex;flex-direction:column;gap:24px;padding-bottom:120px}
 .ex .yes .mono b{color:#16A34A;font-weight:400}.ex .no .mono b{color:var(--red);font-weight:400}
 @media(max-width:520px){.pill{min-height:0}.pill h3{margin-top:28px}.stmt{padding:36px 24px 40px}.mv{min-height:0;padding:24px}.mv p{margin-top:24px}}
 </style>
-<section class="chap glow" id="intro-open"><h2>Introduction</h2><p>Who we are, what we ship and how we sound. Start here — everything else is built on it.</p></section>
+<section class="chap glow" id="intro-open"><h2>Introduction</h2><p>Who we are, what we ship, how we sound.</p></section>
 
+<style>
+.ab{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:0;min-height:520px;overflow:hidden}
+.ab-l{padding:64px 56px;display:flex;flex-direction:column;justify-content:space-between;gap:40px}
+.ab-l .mono{color:var(--red)}
+.ab-big{margin:0;font:400 clamp(40px,4.6vw,68px)/1 "Stack Sans Notch",Geist,sans-serif;letter-spacing:-.045em}
+.ab-big span{color:var(--red)}
+.ab-sub{margin:0;color:var(--muted);font-size:16px;max-width:340px}
+.ab-r{position:relative;background:var(--card) radial-gradient(color-mix(in srgb,var(--text) 14%,transparent) .9px,transparent 1.2px) 0 0/16px 16px;border-left:1px solid var(--line);min-height:420px}
+.fig,.code{position:absolute;background:var(--panel);border:1px solid var(--line);border-radius:14px;box-shadow:0 18px 40px -18px rgba(0,10,51,.25);overflow:hidden}
+.fig{left:9%;top:11%;width:60%}
+.code{right:7%;bottom:10%;width:58%}
+.wbar{display:flex;align-items:center;justify-content:space-between;padding:10px 12px;border-bottom:1px solid var(--line);font:10.5px "Geist Mono",monospace;color:var(--muted)}
+.wbar i{display:inline-flex;gap:4px}.wbar i b{width:7px;height:7px;border-radius:50%;background:var(--line)}
+.fbody{padding:26px 18px 18px;position:relative}
+.sel{position:relative;padding:14px;border:1.5px solid #0D99FF;border-radius:2px}
+.sel::before{content:"Hero · 1440";position:absolute;left:-1.5px;top:-20px;font:10px "Geist Mono",monospace;color:#0D99FF}
+.sel s{position:absolute;width:7px;height:7px;background:#fff;border:1.5px solid #0D99FF}
+.sel s:nth-child(1){left:-4px;top:-4px}.sel s:nth-child(2){right:-4px;top:-4px}.sel s:nth-child(3){left:-4px;bottom:-4px}.sel s:nth-child(4){right:-4px;bottom:-4px}
+.wf{display:grid;gap:7px}
+.wf .nv{display:flex;justify-content:space-between;align-items:center;margin-bottom:6px}.wf .nv u{display:flex;gap:5px}.wf .nv u i{width:16px;height:4px;border-radius:2px;background:var(--line)}
+.wf .h{height:11px;border-radius:3px;background:var(--text);opacity:.9}.wf .h.s{width:62%}
+.wf .t{height:5px;border-radius:3px;background:var(--line);width:80%}
+.wf .btn2{width:62px;height:16px;border-radius:4px;background:var(--red);margin-top:6px}
+.cbody{padding:14px 0 12px;font:11.5px/1.75 "Geist Mono",monospace}
+.cbody div{display:grid;grid-template-columns:30px 1fr;padding-right:12px;opacity:0;transform:translateY(4px)}
+.cbody div span{white-space:pre}.cbody div b{font-weight:400;color:var(--muted);opacity:.6;text-align:right;padding-right:12px}
+.cbody .k{color:var(--red)}.cbody .a{color:#7C5CFF}.cbody .st{color:#16A34A}.cbody .m{color:var(--muted)}
+.cfoot{display:flex;justify-content:space-between;padding:9px 12px;border-top:1px solid var(--line);font:10.5px "Geist Mono",monospace;color:var(--muted)}.cfoot span:last-child{color:#16A34A}
+.match{position:absolute;left:50%;top:49%;transform:translate(-50%,-50%) scale(.6);opacity:0;background:var(--red);color:#fff;font:500 12px Inter,sans-serif;padding:8px 14px;border-radius:999px;box-shadow:0 10px 24px -8px rgba(239,68,68,.6);display:flex;gap:6px;align-items:center;z-index:2;white-space:nowrap}
+.link-ln{position:absolute;left:30%;top:36%;width:42%;height:30%;border:1.5px dashed color-mix(in srgb,var(--red) 55%,transparent);border-left:0;border-bottom:0;border-radius:0 18px 0 0;opacity:0}
+.sec.in .cbody div{animation:codein .4s forwards}
+.sec.in .match{animation:pop .5s 1.3s cubic-bezier(.2,.9,.3,1.4) forwards}
+.sec.in .link-ln{animation:fade .6s 1s forwards}
+@keyframes codein{to{opacity:1;transform:none}}
+@keyframes pop{to{opacity:1;transform:translate(-50%,-50%) scale(1)}}
+.ab-stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+.ab-stats div{padding:36px 32px;border-right:1px solid var(--line)}.ab-stats div:last-child{border:0}
+.ab-stats b{display:block;font:400 clamp(40px,4.4vw,64px)/1 "Stack Sans Notch",Geist,sans-serif;letter-spacing:-.04em}
+.ab-stats b sup{font-size:.45em;color:var(--red);vertical-align:.9em;margin-left:2px}
+.ab-stats span{display:block;margin-top:10px;font:11.5px "Geist Mono",monospace;color:var(--muted);text-transform:uppercase;letter-spacing:.04em}
+.flow{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));position:relative;padding:40px 32px 44px}
+.flow::before{content:"";position:absolute;left:calc(32px + 18px);right:calc(25% - 14px);top:58px;border-top:1.5px dashed color-mix(in srgb,var(--red) 40%,transparent)}
+.step{position:relative;padding-right:20px}
+.step .ibox{position:relative;z-index:1;background:color-mix(in srgb,var(--red) 8%,var(--panel))}
+.step small{display:block;margin:22px 0 6px;font:11px "Geist Mono",monospace;color:var(--red)}
+.step h3{margin:0 0 6px;font:400 24px/1.1 "Stack Sans Notch",Geist,sans-serif;letter-spacing:-.02em}
+.step p{margin:0;color:var(--muted);font-size:14px}
+.step.ai .ibox{border-style:dashed}
+@media(max-width:900px){.ab{grid-template-columns:1fr}.ab-l{padding:40px 28px}.ab-r{border-left:0;border-top:1px solid var(--line);min-height:380px}.ab-stats{grid-template-columns:repeat(2,minmax(0,1fr))}.ab-stats div:nth-child(2){border-right:0}.ab-stats div:nth-child(-n+2){border-bottom:1px solid var(--line)}.flow{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:32px}.flow::before{display:none}}
+@media(max-width:520px){.ab-r{min-height:470px}.fig{left:5%;top:6%;width:76%}.code{right:4%;bottom:5%;width:80%}.match{top:50%}.link-ln{display:none}.ab-stats div{padding:24px 20px}.flow{grid-template-columns:1fr;padding:28px 24px}}
+</style>
 <section class="sec" data-ch="intro" id="about" data-t="About">
-  <div class="head"><h2>About</h2><div><p>Designsuite.ai is a design-to-code shipping studio. One team designs your product and ships the front end, so what you approve in Figma is exactly what users see in the browser.</p></div></div>
-  <div class="panel stmt"><span class="mono">/ About us</span><p>Designed and shipped by the same hands. No Figma handoff — just production-ready front-end code.</p></div>
-  <div class="row r4" id="pillars"></div>
+  <div class="head"><h2>About</h2><div><p>A design-to-code shipping studio.</p></div></div>
+  <div class="panel ab">
+    <div class="ab-l"><span class="mono">/ About us</span><p class="ab-big">Designed and shipped by the <span>same hands.</span></p><p class="ab-sub">No Figma handoff — just production-ready front-end code.</p></div>
+    <div class="ab-r" aria-hidden="true">
+      <div class="fig"><div class="wbar"><span>design.fig</span><i><b></b><b></b><b></b></i></div><div class="fbody"><div class="sel"><s></s><s></s><s></s><s></s><div class="wf"><div class="nv" id="abLogo"></div><div class="h"></div><div class="h s"></div><div class="t"></div><div class="t" style="width:58%"></div><div class="btn2"></div></div></div></div></div>
+      <div class="link-ln"></div>
+      <div class="code"><div class="wbar"><span>src/app/page.tsx</span><i><b></b><b></b><b></b></i></div><div class="cbody" id="abCode"></div><div class="cfoot"><span>$ ship --prod</span><span>✓ live</span></div></div>
+      <span class="match">✦ 1:1 match</span>
+    </div>
+  </div>
 </section>
 
 <section class="sec" data-ch="intro" id="mission" data-t="Mission & vision">
-  <div class="head"><h2>Mission &amp; vision</h2><div><p>What we do every day, and the standard every release is held to.</p></div></div>
+  <div class="head"><h2>Mission &amp; vision</h2><div><p>What we do, and the bar we hold.</p></div></div>
   <div class="row r2" style="margin-top:0">
     <div class="panel mv"><span class="mono">/ Mission</span><p>One team that designs your product and ships the front end.</p></div>
     <div class="panel mv"><span class="mono">/ Vision</span><p>What you approve in Figma is exactly what users see in the browser — on every product we touch.</p></div>
@@ -182,11 +240,11 @@ main{display:flex;flex-direction:column;gap:24px;padding-bottom:120px}
 </section>
 
 <section class="sec" data-ch="intro" id="tone" data-t="Tone of voice">
-  <div class="head"><h2>Tone of voice</h2><div><p>We talk like the people doing the work: direct, practical and allergic to jargon.</p></div></div>
+  <div class="head"><h2>Tone of voice</h2><div><p>Direct, practical, allergic to jargon.</p></div></div>
   <div class="row r4" id="tones" style="margin-top:0"></div>
 </section>
 
-<section class="chap glow" style="background-position:0 100%"><h2>Logo</h2><p>One symbol, one wordmark, five colourways. Every file you need is here — copy it or download it.</p></section>
+<section class="chap glow" style="background-position:0 100%"><h2>Logo</h2><p>One symbol, one wordmark, five colourways.</p></section>
 
 <style>
 .sec{background:var(--card);border-radius:24px;padding:8px;opacity:0;transform:translateY(24px);transition:opacity .7s,transform .7s cubic-bezier(.2,.8,.2,1)}
@@ -213,7 +271,7 @@ main{display:flex;flex-direction:column;gap:24px;padding-bottom:120px}
 #cons text{font:12px "Geist Mono",monospace;fill:var(--text)}#cons text.s{font:12px Geist,sans-serif;fill:var(--muted)}
 </style>
 <section class="sec" data-ch="logo" id="construction" data-t="Construction">
-  <div class="head"><h2>Construction</h2><div><p>Four identical petals, each a quarter circle turned 90° from the last. Where they meet, a four-point spark opens. The centre always stays empty.</p><p>Toggle the layers to see how it’s built.</p></div></div>
+  <div class="head"><h2>Construction</h2><div><p>Four petals. One empty spark at the centre.</p></div></div>
   <div class="panel" id="cons">
     <div class="chips"><button class="chip" data-l="geo" aria-pressed="true">Geometry</button><button class="chip" data-l="grid" aria-pressed="true">Grid</button><button class="chip" data-l="clear" aria-pressed="false">Clearspace</button></div>
     <svg viewBox="0 0 1120 640" id="consSvg" aria-label="Logo construction diagram"></svg>
@@ -241,7 +299,7 @@ main{display:flex;flex-direction:column;gap:24px;padding-bottom:120px}
 .tl{padding:6px 4px 10px}
 </style>
 <section class="sec" data-ch="logo" id="motion" data-t="Motion">
-  <div class="head"><h2>Motion</h2><div><p>One slow, full turn of the symbol. The wordmark holds still. Here it follows your scroll — down to turn, up to rewind.</p></div></div>
+  <div class="head"><h2>Motion</h2><div><p>One slow turn. Scroll to play.</p></div></div>
   <div class="panel stage" id="stage"><div class="glow"></div><div id="motionLogo"></div><button class="replay" id="replay">↻&nbsp; Replay</button><span class="time mono" id="clock">00:00.00</span></div>
   <div class="row r4" id="kfs" style="grid-template-columns:repeat(auto-fit,minmax(150px,1fr))"></div>
   <div class="tl"><div class="track"><i id="prog"></i></div><span class="mono" id="mlab">360° · 2.4 s · linked to scroll</span></div>
@@ -283,7 +341,7 @@ main{display:flex;flex-direction:column;gap:24px;padding-bottom:120px}
 .toast.show{opacity:1;transform:translate(-50%,0)}
 </style>
 <section class="sec" data-ch="logo" id="logos" data-t="Logos">
-  <div class="head"><h2>Logos</h2><div><p>The lockup is the default. Use the symbol alone when the name is already nearby — app icons, avatars, favicons. Use the wordmark alone only in wide, short spaces.</p></div></div>
+  <div class="head"><h2>Logos</h2><div><p>Lockup first. Symbol when space is tight.</p></div></div>
   <div class="panel lockup has-act" id="lockPanel">
     <div class="seg" id="lockTabs"><button data-k="" aria-pressed="true">Default</button><button data-k="dark" aria-pressed="false">Inverse</button><button data-k="brand" aria-pressed="false">Brand</button><button data-k="glow" aria-pressed="false">Glow</button></div>
     <div class="copyable" id="lockLogo" data-copy="lockup" role="button" tabindex="0" aria-label="Copy lockup SVG"></div>
@@ -315,7 +373,7 @@ input[type=range]{width:100%;accent-color:var(--red);height:24px}
 @media(max-width:800px){.pg{grid-template-columns:1fr}.preview{height:340px}}
 </style>
 <section class="sec" data-ch="logo" id="playground" data-t="Playground">
-  <div class="head"><h2>Playground</h2><div><p>Drop the logo on any colour or your own image. It switches between Red, Ink and White on its own — the same way it should in production.</p></div></div>
+  <div class="head"><h2>Playground</h2><div><p>Try it on any colour or image.</p></div></div>
   <div class="pg">
     <div class="panel preview" id="preview"><div id="pgLogo"></div><span class="cap mono" id="pgCap"></span></div>
     <div class="panel ctrl">
@@ -343,12 +401,12 @@ input[type=range]{width:100%;accent-color:var(--red);height:24px}
 .min .lo{color:var(--red)}
 </style>
 <section class="sec" data-ch="logo" id="clearspace" data-t="Clearspace">
-  <div class="head"><h2>Clearspace</h2><div><p>Keep one petal (x) of empty space on every side. Nothing gets in — no type, no image edge, no other logos.</p></div></div>
+  <div class="head"><h2>Clearspace</h2><div><p>One petal of space on every side.</p></div></div>
   <div class="panel cs"><svg id="csSvg" viewBox="0 0 620 300" aria-label="Clearspace diagram"></svg><span class="cap mono">x = ½ symbol height</span></div>
 </section>
 
 <section class="sec" data-ch="logo" id="minimum-size" data-t="Minimum size">
-  <div class="head"><h2>Minimum size</h2><div><p>The lockup holds down to 64 px on screen and 18 mm in print. Go smaller and switch to the symbol — it still reads at 16 px.</p></div></div>
+  <div class="head"><h2>Minimum size</h2><div><p>64 px lockup. 16 px symbol.</p></div></div>
   <div class="minrow">
     <div class="panel min" id="minLock"><span class="cap mono">Lockup</span></div>
     <div class="panel min" id="minSym"><span class="cap mono">Symbol</span></div>
@@ -366,7 +424,7 @@ input[type=range]{width:100%;accent-color:var(--red);height:24px}
 @media(max-width:700px){.cols{grid-template-columns:repeat(2,minmax(0,1fr))}.cols>div{height:180px;padding:24px 20px 44px}.cols .lg{width:min(150px,78%)}.cols .cap{left:14px;bottom:12px}}
 </style>
 <section class="sec" data-ch="logo" id="logo-colours" data-t="Logo colours">
-  <div class="head"><h2>Logo colours</h2><div><p>Red and Ink on light grounds. All white on Ink, Red and the glow. Ink on Paper when red would shout.</p></div></div>
+  <div class="head"><h2>Logo colours</h2><div><p>Five colourways. Pick by background.</p></div></div>
   <div class="cols" id="cols"></div>
 </section>
 
@@ -393,7 +451,7 @@ input[type=range]{width:100%;accent-color:var(--red);height:24px}
 .who b{display:block;font-size:13px}.who span{color:var(--muted);font-size:12px}
 </style>
 <section class="sec" data-ch="logo" id="in-use" data-t="In use">
-  <div class="head"><h2>In use</h2><div><p>Where space is tight, the symbol carries the brand — browser tabs, home screens, profile pictures. The name is never far away.</p></div></div>
+  <div class="head"><h2>In use</h2><div><p>The symbol carries the small spaces.</p></div></div>
   <div class="row r3" style="margin-top:0">
     <div class="panel use"><div class="bar"><div class="tabs"><div class="tab" id="favTab"><span class="tt">designsuite.ai — Studio</span><span style="color:var(--muted);margin-left:auto">×</span></div><div class="tab x"><span class="tt">Inbox (3)</span></div></div><div class="url">designsuite.ai/studio</div></div><div class="txt"><h3>Favicon</h3><span class="cap">Red symbol, reads at 16 px in a busy tab bar</span></div></div>
     <div class="panel use glow"><div class="apps" id="apps"></div><div class="txt"><h3>App icon</h3><span class="cap">Red tile, white symbol</span></div></div>
@@ -409,7 +467,7 @@ input[type=range]{width:100%;accent-color:var(--red);height:24px}
 .mis.glow .cap{color:#fff}
 </style>
 <section class="sec" data-ch="logo" id="misuse" data-t="Misuse">
-  <div class="head"><h2>Misuse</h2><div><p>Ship the logo exactly as drawn. No stretching, rotating, outlines, new colours, rearranging, effects, low contrast or crowding.</p></div></div>
+  <div class="head"><h2>Misuse</h2><div><p>Ship it exactly as drawn.</p></div></div>
   <div class="row r4" id="mis" style="margin-top:0"></div>
 </section>
 
@@ -548,28 +606,28 @@ table.fmt{width:100%;border-collapse:collapse;font-size:14px}
 .panel.close{background:var(--red)}
 </style>
 
-<section class="chap glow" style="background-position:20% 0"><h2>Colour</h2><p>Four colours, one voice. Red signals, Navy speaks, Paper and Ink give it room.</p></section>
+<section class="chap glow" style="background-position:20% 0"><h2>Colour</h2><p>Four colours, one voice.</p></section>
 
 <section class="sec" data-ch="colour" id="primary-colours" data-t="Primary colours">
-  <div class="head"><h2>Primary colours</h2><div><p>Red is the signal — the mark, key actions, moments of emphasis. Navy carries the words. Paper and Ink give everything room to breathe.</p><p>Click any colour to copy its HEX.</p></div></div>
+  <div class="head"><h2>Primary colours</h2><div><p>Four colours. Click to copy.</p></div></div>
   <div class="row r4" id="prim" style="margin-top:0"></div>
 </section>
 
 <section class="sec" data-ch="colour" id="tints" data-t="Tints & shades">
-  <div class="head"><h2>Tints &amp; shades</h2><div><p>For UI states, charts and illustration. Use these steps only — no in-between values.</p></div></div>
+  <div class="head"><h2>Tints &amp; shades</h2><div><p>Use these steps only.</p></div></div>
   <div class="panel tints" id="tintRows"></div>
 </section>
 
 <section class="sec" data-ch="colour" id="proportion" data-t="Proportion">
-  <div class="head"><h2>Proportion</h2><div><p>Use Red like punctuation. Paper and White lead, Navy carries the message, Red lands exactly where the eye should go.</p></div></div>
+  <div class="head"><h2>Proportion</h2><div><p>Use Red like punctuation.</p></div></div>
   <div class="panel prop"><div class="pbar" id="pbar"></div><div class="plab" id="plab"></div></div>
   <div class="row r3" id="contrast"></div>
 </section>
 
-<section class="chap glow" style="background-position:80% 0"><h2>Typography</h2><p>Stack Sans Notch to be remembered. Inter to be read. Geist Mono for the system voice.</p></section>
+<section class="chap glow" style="background-position:80% 0"><h2>Typography</h2><p>Three typefaces, one system.</p></section>
 
 <section class="sec" data-ch="type" id="typeface" data-t="Primary typeface">
-  <div class="head"><h2>Primary typeface</h2><div><p>Our display face — geometric, tightly spaced and confident, with notched details that echo the spark.</p></div></div>
+  <div class="head"><h2>Primary typeface</h2><div><p>Stack Sans Notch — to be remembered.</p></div></div>
   <div class="tf">
     <div class="panel aa">Aa</div>
     <div class="panel tfi"><span class="mono" style="color:var(--red)">/ Primary typeface</span><h3>Stack Sans Notch</h3><p>Use it for headlines, statements, numbers and anything that should be remembered. Headlines track −3% to −5%, line height 92–110%.</p><div class="wts" id="wts"></div><p class="chars">ABCDEFGHIJKLMNOPQRSTUVWXYZ abcdefghijklmnopqrstuvwxyz 0123456789 !?&amp;@#%(—)/→</p></div>
@@ -577,7 +635,7 @@ table.fmt{width:100%;border-collapse:collapse;font-size:14px}
 </section>
 
 <section class="sec" data-ch="type" id="supporting" data-t="Supporting typefaces">
-  <div class="head"><h2>Supporting typefaces</h2><div><p>Inter does the heavy lifting — body copy, UI and long reads. Geist Mono is the system voice — labels, metadata, captions and the “/ section” markers.</p></div></div>
+  <div class="head"><h2>Supporting typefaces</h2><div><p>Inter to read. Geist Mono to label.</p></div></div>
   <div class="row r2" style="margin-top:0">
     <div class="panel sup"><span class="big" style="font-family:Inter,sans-serif">Aa</span><h3 style="font-family:Inter,sans-serif">Inter</h3><p>Regular · Medium · Semi Bold — body, UI and long-form.</p><p class="smp" style="font-family:Inter,sans-serif">One team designs your product and ships the front end.</p></div>
     <div class="panel sup"><span class="big" style="font-family:'Geist Mono',monospace">Aa</span><h3 style="font-family:'Geist Mono',monospace;font-weight:400">Geist Mono</h3><p>Regular — labels, metadata and captions.</p><p class="smp" style="font-family:'Geist Mono',monospace;font-size:14px;letter-spacing:.04em">/ SELECTED WORK<br>/ CASE STUDY 04<br>V1.0 — 2026</p></div>
@@ -585,15 +643,15 @@ table.fmt{width:100%;border-collapse:collapse;font-size:14px}
 </section>
 
 <section class="sec" data-ch="type" id="hierarchy" data-t="Hierarchy">
-  <div class="head"><h2>Hierarchy</h2><div><p>Five levels cover everything we ship. Contrast comes from size, not weight.</p></div></div>
+  <div class="head"><h2>Hierarchy</h2><div><p>Five levels. Contrast from size, not weight.</p></div></div>
   <div class="panel hier" id="hier"></div>
   <div class="row r3" id="rules"></div>
 </section>
 
-<section class="chap glow" style="background-position:50% 100%"><h2>Graphics</h2><p>A pattern built from the mark, a spark from its negative space, and a calm 12-column grid.</p></section>
+<section class="chap glow" style="background-position:50% 100%"><h2>Graphics</h2><p>Pattern, spark and grid.</p></section>
 
 <section class="sec" data-ch="graphics" id="pattern" data-t="Pattern & motif">
-  <div class="head"><h2>Pattern &amp; motif</h2><div><p>The symbol repeats into a modular pattern for backgrounds, packaging and motion. The four-point spark — lifted from its negative space — works as a bullet, a cursor or a highlight.</p></div></div>
+  <div class="head"><h2>Pattern &amp; motif</h2><div><p>Built from the mark.</p></div></div>
   <div class="panel pat" id="patPanel"><div class="seg" id="patTabs"><button data-v="paper" aria-pressed="true">Paper</button><button data-v="red" aria-pressed="false">Red</button><button data-v="white" aria-pressed="false">White</button></div><svg id="patSvg" aria-label="Pattern made from the symbol"></svg></div>
   <div class="row r3">
     <div class="panel use2"><ul id="spkList"></ul><span class="mono">Spark as bullet</span></div>
@@ -603,13 +661,13 @@ table.fmt{width:100%;border-collapse:collapse;font-size:14px}
 </section>
 
 <section class="sec" data-ch="graphics" id="layout" data-t="Grid & the slash">
-  <div class="head"><h2>Grid &amp; the slash</h2><div><p>A 12-column grid, 80 px margins and hairline rules keep things calm. A forward slash marks every section label — the quiet signature of our system voice.</p></div></div>
+  <div class="head"><h2>Grid &amp; the slash</h2><div><p>12 columns. One slash per label.</p></div></div>
   <div class="panel grid12"><div class="gov" id="gov"></div><div class="seg gtog" id="gridTog"><button data-v="on" aria-pressed="true">Grid on</button><button data-v="off" aria-pressed="false">Off</button></div>
     <span class="lbl" style="position:relative">/ Selected work</span><h3>Products we’ve designed, built and shipped.</h3><div class="svc" id="svc"></div></div>
   <div class="specs"><span>12 col · 73 px · 12 px gutter</span><span>80 px outer margins</span><span>Hairline rules at 15% Navy</span><span>“/ label” in Geist Mono above every heading</span><span>Generous whitespace — let one idea lead</span></div>
 </section>
 
-<section class="chap glow" style="background-position:0 30%"><h2>Social media</h2><p>One big idea per post. Type does the work; the spark and a single Red accent sign it off.</p></section>
+<section class="chap glow" style="background-position:0 30%"><h2>Social media</h2><p>One big idea per post.</p></section>
 
 <style>
 .chn{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
@@ -654,12 +712,12 @@ table.fmt{width:100%;border-collapse:collapse;font-size:14px}
 </style>
 
 <section class="sec" data-ch="social" id="channels" data-t="Channels">
-  <div class="head"><h2>Channels</h2><div><p>Where Designsuite.ai shows up. Same voice, same red, everywhere — follow along or send a client straight to the proof.</p></div></div>
+  <div class="head"><h2>Channels</h2><div><p>Where we show up.</p></div></div>
   <div class="chn" id="chn"></div>
 </section>
 
 <section class="sec" data-ch="social" id="from-feed" data-t="From the feed">
-  <div class="head"><h2>From the feed</h2><div><p>Recent posts from our Instagram and LinkedIn — the system out in the wild. Click any post to open it.</p></div></div>
+  <div class="head"><h2>From the feed</h2><div><p>The system, out in the wild.</p></div></div>
   <div class="feedhd" style="margin-top:0"><b>Instagram · @designsuite.ai</b><a href="https://www.instagram.com/designsuite.ai/" target="_blank" rel="noopener">View profile ↗</a></div>
   <div class="igrid" id="igGrid"></div>
   <div class="feedhd"><b>LinkedIn · Designsuite.ai</b><a href="https://www.linkedin.com/company/designsuite-ai/" target="_blank" rel="noopener">View page ↗</a></div>
@@ -667,35 +725,35 @@ table.fmt{width:100%;border-collapse:collapse;font-size:14px}
 </section>
 
 <section class="sec" data-ch="social" id="feed" data-t="Post templates">
-  <div class="head"><h2>Post templates</h2><div><p>Start new posts from these. Three types cover most of what we publish: an insight, a case-study number and a build note. One idea, one accent, the symbol in the corner.</p></div></div>
+  <div class="head"><h2>Post templates</h2><div><p>One idea, one accent, one symbol.</p></div></div>
   <div class="row r3" id="posts" style="margin-top:0"></div>
 </section>
 
 <section class="sec" data-ch="social" id="stories" data-t="Stories & profiles">
-  <div class="head"><h2>Stories &amp; profiles</h2><div><p>Stories use the same type and colour. The profile gets the red disc and one cover line — never a busy collage.</p></div></div>
+  <div class="head"><h2>Stories &amp; profiles</h2><div><p>Same type, same red, no collage.</p></div></div>
   <div class="stories" id="storyRow"></div>
 </section>
 
 <section class="sec" data-ch="social" id="portfolio" data-t="Portfolio">
-  <div class="head"><h2>Portfolio</h2><div><p>Shots and case studies on Dribbble and Behance. Design, next to what shipped.</p></div></div>
+  <div class="head"><h2>Portfolio</h2><div><p>Design, next to what shipped.</p></div></div>
   <div class="pf" id="pf"></div>
 </section>
 
 <section class="sec" data-ch="social" id="formats" data-t="Formats">
-  <div class="head"><h2>Formats</h2><div><p>Design at these sizes and keep text in the safe area, so the app’s own buttons never crop it.</p></div></div>
+  <div class="head"><h2>Formats</h2><div><p>Sizes and safe areas per platform.</p></div></div>
   <div class="panel scroll"><table class="fmt stack" id="fmt"></table></div>
   <p class="mono" style="margin:12px 8px 4px">Sizes as of December 2026 (Hootsuite, Sprout Social). Platforms change them often — check before a big campaign.</p>
 </section>
 
-<section class="chap glow" style="background-position:100% 60%"><h2>AI guidelines</h2><p>How we use AI — fast, honest and always signed off by a person.</p></section>
+<section class="chap glow" style="background-position:100% 60%"><h2>AI guidelines</h2><p>Fast, honest, signed off by a person.</p></section>
 
 <section class="sec" data-ch="ai" id="ai-principles" data-t="Principles">
-  <div class="head"><h2>Principles</h2><div><p>AI speeds up how we work; people still make every call. These four rules cover every AI-assisted design, image, line of copy and line of code with our name on it.</p><span class="draft">✦ Draft — review with the team before publishing</span></div></div>
+  <div class="head"><h2>Principles</h2><div><p>AI drafts. People decide.</p><span class="draft">✦ Draft — review with the team before publishing</span></div></div>
   <div class="row r4" id="aiPrin" style="margin-top:0"></div>
 </section>
 
 <section class="sec" data-ch="ai" id="ai-imagery" data-t="AI imagery">
-  <div class="head"><h2>AI imagery</h2><div><p>Generated images should look like part of the system — abstract, product-led and on palette. Never a stock photo pretending to be real.</p></div></div>
+  <div class="head"><h2>AI imagery</h2><div><p>Abstract, product-led, on palette.</p></div></div>
   <div class="row r2" style="margin-top:0">
     <div class="panel dd"><h3><span style="color:#16A34A">✓</span> Do</h3><ul class="y"><li>Abstract forms, light and texture in Red, Navy, Paper and Peach</li><li>Product and interface renders that show real work</li><li>Crops with space left for one headline</li><li>Add our type and symbol afterwards, in design tools</li></ul></div>
     <div class="panel dd"><h3><span style="color:var(--red)">✕</span> Don’t</h3><ul class="n"><li>Generated people shown as our team, clients or testimonials</li><li>AI-made versions or redraws of our logo or symbol</li><li>Text baked into the image — it comes out wrong</li><li>Glowing brains, robots and circuit-board clichés</li></ul></div>
@@ -703,20 +761,20 @@ table.fmt{width:100%;border-collapse:collapse;font-size:14px}
 </section>
 
 <section class="sec" data-ch="ai" id="ai-prompts" data-t="Prompt kit">
-  <div class="head"><h2>Prompt kit</h2><div><p>Start every AI session with the brand block so outputs land closer to the system. Copy, paste, add your task.</p></div></div>
+  <div class="head"><h2>Prompt kit</h2><div><p>Start every session with the brand block.</p></div></div>
   <div class="row r3" id="prompts" style="margin-top:0"></div>
 </section>
 
 <section class="sec" data-ch="ai" id="ai-check" data-t="Before you ship">
-  <div class="head"><h2>Before you ship</h2><div><p>Run this list on anything AI touched. Ticks reset when you reload.</p></div></div>
+  <div class="head"><h2>Before you ship</h2><div><p>Six checks for anything AI touched.</p></div></div>
   <div class="panel chk" id="chk"></div>
   <div class="chkfoot"><span class="mono" id="chkCount"></span><button class="cbtn" id="chkReset">Reset</button></div>
 </section>
 
-<section class="chap glow" style="background-position:60% 20%"><h2>Downloads</h2><p>Every logo, colour and type token in one place — ready to copy, download and ship.</p></section>
+<section class="chap glow" style="background-position:60% 20%"><h2>Downloads</h2><p>Everything you need, in one place.</p></section>
 
 <section class="sec" data-ch="downloads" id="assets" data-t="Assets">
-  <div class="head"><h2>Assets</h2><div><p>Copy or download any file. SVGs paste into Figma as editable vectors, PNGs come high-res on transparent backgrounds, and tokens drop straight into CSS or Tailwind.</p></div></div>
+  <div class="head"><h2>Assets</h2><div><p>Copy it, download it, ship it.</p></div></div>
   <div class="panel kitbar"><div><b>Full brand kit</b><small>Every logo as SVG and PNG, plus colour, type and Tailwind tokens, in one ZIP.</small></div><button id="kitBtn"><svg viewBox="0 0 24 24"><path d="M12 4v11M7.5 10.5 12 15l4.5-4.5M5 19.5h14"/></svg><span>Download kit (.zip)</span></button></div>
   <div class="panel dl" id="dl"></div>
   <div class="panel close"><div id="closeMark"></div><h3>Let’s build something<br>that works.</h3><p>Questions about the brand? Book a call with the design team before you ship.</p></div>
@@ -726,6 +784,51 @@ table.fmt{width:100%;border-collapse:collapse;font-size:14px}
 </main>
 </div>
 
+<style id="spacing">
+/* Spacing pass — more air between and inside sections */
+.app{gap:32px;padding:20px}
+.side{padding:20px 14px}
+.nav a{padding:8px 10px}
+main{gap:56px;padding-bottom:160px}
+.hero{padding:44px 56px 28px}
+.hero-body{padding:56px 0 72px}
+.chap{min-height:360px;padding:48px 52px}
+.sec{padding:12px}
+.sec>.head{padding:44px 40px 52px;gap:56px}
+.head h2{font-size:46px}
+.head p{font-size:15px;line-height:1.65;margin-bottom:10px}
+.row{gap:12px;margin-top:12px}
+.stmt{padding:72px 56px 80px}
+.pill{padding:32px;min-height:268px}
+.mv{padding:40px;min-height:270px}
+.panel.tag{min-height:360px}
+.tone{padding:32px}.ex{margin-top:24px;padding-top:20px;gap:18px}
+.tints{padding:32px;gap:24px}
+.prop{padding:36px}
+.tfi{padding:40px;gap:22px}.sup{padding:36px}
+.hier{padding:12px 40px}.hrow{padding:30px 0}
+.rule{padding:28px}
+.use2{padding:32px}
+.grid12{padding:56px 64px}.gov{inset:0 64px}
+.specs{margin-top:16px;gap:10px}
+.feedhd{margin:32px 8px 14px}
+.igrid,.pf,.chn{gap:12px}
+.chn a{padding:28px;min-height:212px}
+.lip .hd{padding:20px 20px 12px}.lip .big{padding:8px 20px 22px}.lip p{padding:0 20px 18px}.lip .ft{padding:14px 20px}
+.pf .tx{padding:18px 20px 20px}
+.post{padding:32px}
+.aip{padding:32px}.aip h3{margin-top:52px}
+.dd{padding:32px}.dd ul{gap:14px}
+.pk{padding:28px;gap:16px}
+.chk{padding:12px 32px}.chkfoot{padding:8px 8px 4px}
+.kitbar{padding:24px 28px;margin-bottom:12px}
+.dl{padding:12px 28px}.dlr{padding:18px 0}
+.close{margin-top:12px;min-height:380px}
+.use{padding:28px}
+footer{padding:0 12px}
+@media(max-width:900px){main{gap:32px}.sec>.head{padding:28px 20px 32px;gap:16px}.chap{padding:32px 28px;min-height:280px}.hero{padding:24px 24px 16px}.hero-body{padding:32px 0 40px}.grid12{padding:36px 28px}.gov{inset:0 28px}}
+@media(max-width:520px){.pill,.mv,.chn a{min-height:0}.pill h3{margin-top:28px}.aip h3{margin-top:32px}.app{padding:12px;gap:16px}.head h2{font-size:36px}.pill,.tone,.mv,.aip,.dd,.use2,.post{padding:24px}.stmt{padding:40px 24px 44px}.tints,.prop,.tfi,.sup{padding:24px}.hier{padding:8px 20px}.chk{padding:8px 20px}.dl{padding:8px 18px}}
+</style>
 <div class="pager" aria-label="Section navigation"><button id="prev" aria-label="Previous section">←</button><i id="pgIcon"></i><span id="pgCh">Designsuite.ai</span><span>·</span><b id="pgName">Cover</b><span class="mono" id="pgNum"></span><button id="next" aria-label="Next section">→</button></div>
 <div class="toast" id="toast" role="status">✓&nbsp; SVG copied</div>
 
@@ -773,11 +876,12 @@ $('apps').innerHTML=Array.from({length:8},(_,i)=>i===5?`<i class="on">${logo('sy
 
 /* ---------- introduction ---------- */
 {const ic=d=>`<svg viewBox="0 0 24 24" aria-hidden="true">${d}</svg>`;
-const PIL=[['Design','UX research, flows and high-fidelity UI in Figma, with spec-level detail. Graphics and print too.','<path d="M12 3 5 10l3 9h8l3-9z"/><path d="M12 3v9"/><circle cx="12" cy="13" r="1.4"/>'],
- ['Build','Design tokens and components mirrored 1:1 in code. Front-end and mobile, built on our own system.','<path d="m8 7-5 5 5 5M16 7l5 5-5 5M13.5 5l-3 14"/>'],
- ['Ship','QA against the design, testing and deployment. MVP clean-up and agentic SaaS conversion.','<path d="M6 18 18 6M9 6h9v9"/>'],
- ['AI-accelerated','Claude MCP + Figma speed up every stage — without trading away the craft.','<path d="M12 3c.6 4.5 3.5 7.4 8 8-4.5.6-7.4 3.5-8 8-.6-4.5-3.5-7.4-8-8 4.5-.6 7.4-3.5 8-8z"/>']];
-$('pillars').innerHTML=PIL.map(([t,d,i],k)=>`<div class="panel pill"><div class="top"><span class="ibox">${ic(i)}</span><span class="mono">0${k+1}</span></div><h3>${t}</h3><p>${d}</p></div>`).join('');
+const PIL=[['Design','Research to high-fidelity UI.','<path d="M12 3 5 10l3 9h8l3-9z"/><path d="M12 3v9"/><circle cx="12" cy="13" r="1.4"/>'],
+ ['Build','Tokens and components, 1:1 in code.','<path d="m8 7-5 5 5 5M16 7l5 5-5 5M13.5 5l-3 14"/>'],
+ ['Ship','QA, test, deploy. Then iterate.','<path d="M6 18 18 6M9 6h9v9"/>'],
+ ['AI-accelerated','Claude MCP + Figma, at every stage.','<path d="M12 3c.6 4.5 3.5 7.4 8 8-4.5.6-7.4 3.5-8 8-.6-4.5-3.5-7.4-8-8 4.5-.6 7.4-3.5 8-8z"/>']];
+$('abLogo').innerHTML=logo('lockup','fixed',58)+'<u><i></i><i></i><i></i></u>';
+$('abCode').innerHTML=[['<span class="k">import</span> { Hero } <span class="k">from</span> <span class="st">"@/ds"</span>'],[''],['&lt;<span class="a">Hero</span>'],['  title=<span class="st">"Design that ships."</span>'],['  cta=<span class="st">"Book a build call"</span>'],['  tokens=<span class="m">{ds}</span> /&gt;']].map(([c],n)=>`<div style="animation-delay:${.25+n*.12}s"><b>${n+1}</b><span>${c}</span></div>`).join('');
 const TONE=[['Clear','Say the useful thing first. Short sentences, plain words, no buzzwords.','Here’s what’s slowing sign-ups.','Leveraging synergies to unlock value.'],
  ['Confident','Back it with evidence and own the call.','Ship the simpler flow.','Maybe we could possibly try…'],
  ['Crafted','Every word earns its place — the same care we give pixels.','Pixel-perfect design. Production-ready code.','We do all kinds of design stuff!'],
@@ -978,8 +1082,11 @@ $('q').addEventListener('input',e=>{const q=e.target.value.trim().toLowerCase();
 addEventListener('keydown',e=>{if(e.key==='/'&&document.activeElement.tagName!=='INPUT'){e.preventDefault();$('q').focus()}});
 
 /* theme */
-const setTheme=t=>{document.documentElement.dataset.theme=t;document.querySelectorAll('#theme button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.t===t));try{localStorage.setItem('ds-theme',t)}catch(e){}};
-try{const s=localStorage.getItem('ds-theme');if(s)setTheme(s)}catch(e){}
+let THEME='light';
+const setTheme=t=>{THEME=t;document.documentElement.dataset.theme=t;document.querySelectorAll('#theme button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.t===t))};
+setTheme('light');
+// always open in light mode; ignore any theme the host app sets on the page
+new MutationObserver(()=>{if(document.documentElement.dataset.theme!==THEME)document.documentElement.dataset.theme=THEME}).observe(document.documentElement,{attributes:true,attributeFilter:['data-theme']});
 $('theme').addEventListener('click',e=>{const b=e.target.closest('button');if(b)setTheme(b.dataset.t)});
 
 /* ---------- scrollspy, reveal, pager ---------- */
