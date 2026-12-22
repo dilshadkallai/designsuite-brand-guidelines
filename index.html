@@ -7,12 +7,13 @@
 <meta name="claude:search" content="An interactive brand guidelines website for Designsuite.ai, a design-to-code shipping studio, covering introduction, logo, colour, typography, graphics, social media, AI guidelines and downloads. Visitors scroll through construction, motion, logo versions, a live playground, clearspace, minimum size, colourways, real-world use and misuse. It has a sticky sidebar, a minimal white hero with a large logo symbol and its construction lines, and copy and download buttons for every logo as SVG or PNG plus a full brand-kit ZIP, like an online brand book or brand portal.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://unpkg.com/lenis@1.3.30/dist/lenis.css">
 <link href="https://fonts.googleapis.com/css2?family=Stack+Sans+Notch:wght@200..700&family=Inter:wght@400;500;600&family=Geist:wght@400;500;600&family=Geist+Mono:wght@400&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:light;--bg:#EEECE9;--card:#F6F5F3;--panel:#FFFFFF;--ink:#000A33;--text:#000A33;--muted:#6B6E7E;--line:#E3E0DB;--red:#EF4444;--paper:#F0EDEB;--blush:#FDE3E1;--peach:#FFC59E;--logo-ink:#000A33;--seg:#F1EFEC;--dot:#E4E4E4;--t0:#EEF0F5;--t1:#E3E7F0;--tb:#FDE3E1;--tp:#FFE9D6;--tl:#E6ECFB}
 :root[data-theme=dark]{color-scheme:dark;--bg:#0B0C12;--card:#14151C;--panel:#1C1D25;--text:#F2F1EE;--muted:#9A9CAA;--line:#2A2B35;--logo-ink:#FFFFFF;--seg:#24252E;--dot:#2A2B35;--t0:#20222C;--t1:#262935;--tb:#3A2228;--tp:#3A2E25;--tl:#222A40}
 *{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth;scroll-padding-top:16px}
+html{scroll-padding-top:16px}
 body{margin:0;background:var(--bg);color:var(--text);font:15px/1.55 Inter,ui-sans-serif,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased;transition:background .3s}
 button{font:inherit;color:inherit;cursor:pointer;border:0;background:none}
 button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid var(--red);outline-offset:2px}
@@ -76,7 +77,7 @@ main{display:flex;flex-direction:column;gap:24px;padding-bottom:120px}
 </style>
 
 <div class="app">
-<aside class="side">
+<aside class="side" data-lenis-prevent>
   <div class="brand"><div class="tile" id="tileMark"></div><div><b>Designsuite.ai</b><span>Brand guidelines · v1.0</span></div><button class="sbt" id="sbToggle" aria-label="Collapse sidebar" aria-expanded="true" title="Collapse sidebar  [ ]"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="M9 4v16M15.5 10 13.5 12l2 2"/></svg></button></div>
   <label class="search"><svg width="13" height="13" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" style="color:var(--muted)"><circle cx="7" cy="7" r="5"/><path d="m11 11 3.5 3.5"/></svg><input id="q" type="search" placeholder="Search" aria-label="Search sections"><kbd>/</kbd></label>
   <nav class="nav" id="nav"></nav>
@@ -832,6 +833,15 @@ footer{padding:0 12px}
 <div class="pager" aria-label="Section navigation"><button id="prev" aria-label="Previous section">←</button><i id="pgIcon"></i><span id="pgCh">Designsuite.ai</span><span>·</span><b id="pgName">Cover</b><span class="mono" id="pgNum"></span><button id="next" aria-label="Next section">→</button></div>
 <div class="toast" id="toast" role="status">✓&nbsp; SVG copied</div>
 
+<script src="https://unpkg.com/lenis@1.3.30/dist/lenis.min.js"></script>
+<script>
+/* ---------- Lenis smooth scroll ---------- */
+window.LENIS=null;
+if(window.Lenis&&!matchMedia('(prefers-reduced-motion: reduce)').matches){
+  LENIS=new Lenis({autoRaf:true,lerp:.085,wheelMultiplier:1,anchors:{offset:-16}});
+}
+window.glide=el=>{if(!el)return;if(LENIS)LENIS.scrollTo(el,{offset:-16,duration:1.2});else el.scrollIntoView({behavior:'smooth'})};
+</script>
 <script>
 {
 /* ---------- logo geometry (exported from Figma: ds-logo / light) ---------- */
@@ -1102,8 +1112,8 @@ const spy=new IntersectionObserver(es=>{es.forEach(e=>{if(!e.isIntersecting)retu
 const rev=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');rev.unobserve(e.target)}}),{threshold:.12});
 secs.forEach(s=>{spy.observe(s);rev.observe(s)});
 new IntersectionObserver(([e])=>{if(e.isIntersecting){cur=-1;$('pgCh').textContent='Designsuite.ai';$('pgName').textContent='Cover';$('pgNum').textContent='';}},{rootMargin:'-45% 0px -50% 0px'}).observe($('top'));
-const go=d=>{const i=Math.max(0,Math.min(secs.length-1,cur+d));secs[i].scrollIntoView({behavior:'smooth'})};
-$('prev').onclick=()=>cur<=0?$('top').scrollIntoView({behavior:'smooth'}):go(-1);$('next').onclick=()=>go(1);
+const go=d=>{const i=Math.max(0,Math.min(secs.length-1,cur+d));glide(secs[i])};
+$('prev').onclick=()=>cur<=0?glide($('top')):go(-1);$('next').onclick=()=>go(1);
 addEventListener('keydown',e=>{if(document.activeElement.tagName==='INPUT')return;if(e.key==='ArrowRight')go(1);if(e.key==='ArrowLeft')go(-1)});
 
 /* ---------- construction ---------- */
