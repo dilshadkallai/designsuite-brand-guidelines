@@ -1174,7 +1174,7 @@ const autoV=()=>pg.img?'white':BG[pg.bg][1];
 function renderPg(){const p=$('preview'),[c]=BG[pg.bg];const v=pg.col==='auto'?autoV():pg.col;
  p.style.backgroundImage=pg.img?`url(${pg.img})`:c==='glow'?'linear-gradient(128deg,#FF9C8E,#EF4444 38%,#9C1B45 72%,#140C38)':c==='glow2'?'linear-gradient(200deg,#FFC59E,#EF4444 50%,#000A33)':'none';
  p.style.backgroundColor=c.startsWith('glow')?'':c;p.classList.toggle('lightbg',!pg.img&&BG[pg.bg][1]!=='white'&&BG[pg.bg][1]!=='dark');
- const w=(pg.type==='symbol'?180:pg.type==='wordmark'?460:560)*pg.size/100;$('pgLogo').innerHTML=logo(pg.type,v,Math.round(w));
+ const w=(pg.type==='symbol'?180:pg.type==='wordmark'?460:560)*pg.size/100;$('pgLogo').innerHTML=logo(pg.type,v==='light'?'fixed':v,Math.round(w));
  $('pgCap').textContent=`${pg.col==='auto'?'Auto colour · ':''}${{light:'Red + Ink',dark:'Red + White',white:'Mono white',navy:'Mono ink'}[v]}`;$('sizeVal').textContent=pg.size+'%';pg.v=v;const ap=$('actPg');if(ap){ap.dataset.t=pg.type;ap.dataset.v=v}}
 const segs=(id,key)=>$(id).addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;pg[key]=b.dataset.v;$(id).querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));renderPg()});
 segs('pgType','type');segs('pgCol','col');
